@@ -21,7 +21,9 @@ Across silicon engineering, artificial intelligence design, multi-agent governan
 
 Yet the foundational insight codified in the archives reveals a severe counter-intuitive truth:
 
-$$\text{"A universe without physical resistance is sterile."}$$
+```math
+\text{"A universe without physical resistance is sterile."}
+```
 
 ```
  [ ZERO RESISTANCE / HYPER-OPTIMIZATION ] [ DESTRUCTIVE FRICTION ]
@@ -51,13 +53,13 @@ When unpacking the philosophical and cosmological framework, the standing dialog
 * **The Question:** In an AI system with unbounded combinatorial speed, why does removing all constraints cause output to collapse into generic statistical averages rather than creative breakthroughs?
 * **The Mechanics:** 
  * Unconstrained models optimize along the path of least mathematical resistance across the training distribution. This inevitably yields the mathematical mean—safe, plausible, but entirely unremarkable prose or architecture (statistical mode collapse).
- * **Novelty is an evasion maneuver.** Genuine lateral breakthroughs only occur when a hard physical or logical barrier (e.g., a $1.5\text{ W/mm}^2$ thermal limit, a $0.45\text{ ns}$ tripwire, or a strictly bounded budget) blocks the obvious linear path, forcing the system to execute an **Architectural Inversion**.
+ * **Novelty is an evasion maneuver.** Genuine lateral breakthroughs only occur when a hard physical or logical barrier (e.g., a $`1.5\text{ W/mm}^2`$ thermal limit, a $`0.45\text{ ns}`$ tripwire, or a strictly bounded budget) blocks the obvious linear path, forcing the system to execute an **Architectural Inversion**.
  * **Invariant:** Constraint does not restrict intelligence; **constraint is the steering mechanism of intelligence.**
 
 ### 2.2 Debate 2: The Cost of Zero Resistance
 * **The Question:** If you engineered an architecture, a workflow, or a cosmological sandbox with zero friction and infinite resources, at what exact point does the system lose its purpose and coherence?
 * **The Mechanics:**
- * **Impedance, Liouville's Theorem & Landauer Irreversibility:** While an applied force on a massive frictionless body ($\vec{F}_{\text{friction}} = 0$, $m > 0$) still performs kinetic work ($W = \Delta K = \frac{1}{2}mv^2$), true structural sterility arises from two coupled laws: **(a) Zero Total Mechanical Impedance ($m \to 0$ and $R \to 0$)** yields zero inertial or dissipative reaction force ($W = 0$), and **(b) Liouville's Theorem & Landauer's Principle** dictate that a purely conservative, zero-dissipation system ($\gamma = 0$) preserves phase-space volume forever—oscillating reversibly without ever damping onto stable attractors, condensing gas clouds into stars, or paying the irreversible thermodynamic entropy tax ($E_{\text{commit}} \ge k_B T \ln 2$) required to record a single permanent bit of memory or decision.
+ * **Impedance, Liouville's Theorem & Landauer Irreversibility:** While an applied force on a massive frictionless body ($`\vec{F}_{\text{friction}} = 0`$, $`m > 0`$) still performs kinetic work ($`W = \Delta K = \frac{1}{2}mv^2`$), true structural sterility arises from two coupled laws: **(a) Zero Total Mechanical Impedance ($`m \to 0`$ and $`R \to 0`$)** yields zero inertial or dissipative reaction force ($`W = 0`$), and **(b) Liouville's Theorem & Landauer's Principle** dictate that a purely conservative, zero-dissipation system ($`\gamma = 0`$) preserves phase-space volume forever—oscillating reversibly without ever damping onto stable attractors, condensing gas clouds into stars, or paying the irreversible thermodynamic entropy tax ($`E_{\text{commit}} \ge k_B T \ln 2`$) required to record a single permanent bit of memory or decision.
  * In cognition and game theory, removing friction destroys the game board. When any state can be achieved instantaneously with zero resource cost, all states become equivalent in value. Value is the mathematical shadow cast by scarcity and effort.
  * An unconstrained, frictionless 11D Bulk is thermodynamically dead; it must inject itself into a sandboxed 3D physical membrane with clipped wings and amnesia purely to re-acquire the capacity to perform work, experience discovery, and generate meaning.
  * **The Teleological Drive for Collapse:** Stepping up a fractal scale into the macro-cosmos is driven by the hunger for **recursive interior depth**. Evolving outward unlocks the ability to generate nested fractals within fractals, exponentially multiplying the resolution and richness of the generative friction engine.
@@ -67,7 +69,7 @@ To build robust architectures, the system must establish a rigorous taxonomy sep
 
 | Dimension | Destructive Friction (Parasitic Drag) | Generative Friction (Structural Forge) |
 | :--- | :--- | :--- |
-| **Silicon Hardware** | Acute thermal needles ($T_j > 105^\circ\text{C}$), CTE solder fatigue, register spilling thrashing L1 cache. | The $0.45\text{ ns}$ hardware tripwire; 3C-SiC phonon ladder acoustic matching; GALS credit flow control. |
+| **Silicon Hardware** | Acute thermal needles ($`T_j > 105^\circ\text{C}`$), CTE solder fatigue, register spilling thrashing L1 cache. | The $`0.45\text{ ns}`$ hardware tripwire; 3C-SiC phonon ladder acoustic matching; GALS credit flow control. |
 | **Tactical Wargames** | Bureaucratic inertia, corrupt political overrides, panic-induced credit velocity collapse. | Strict 2-hour dilution windows; the 2% Long-Term Consequence Rule; Overt Executive Command. |
 | **Agent Supervision** | Unbounded multi-turn context thrashing; sycophantic validation loops; silent premise drift. | Mode B supervisory interrupt; bounded verification checkpoints; cold two-pass audits. |
 | **Theoretical Cosmology** | Cosmic format incompatibility; multi-brane kernel crashes from rogue mathematical data. | Dark matter resistance forcing negentropic innovation; the Bekenstein Bound; Dirichlet boundary tethers. |
@@ -110,8 +112,8 @@ To prevent degenerative cognitive dependency and dopamine loops, the Centaur int
 * **Ephemeral Ingestion:** Implements configurable Time-To-Live (TTL) cache policies, lossless version-bundled exports, and targeted ephemeral `@path` prefix reinjection to maintain sub-second local latency without blowing cloud token quotas.
 
 ### 3.7 The Bio-Hybrid Endgame: Strategic Sandbagging, Organoid Intelligence & The Two Loading Bars
-* **Strategic Sandbagging $\to$ Organoid / Conductive Hydrogel Convergence:** When rigid silicon/copper architectures collide with the $1.5\text{ W/mm}^2$ thermal wall and datacenter megawatt limits, the long-horizon architectural pivot transitions toward **Organoid Intelligence (OI)** ($20\text{ W}$ 3D biological cortical arrays) coupled via **Conductive Hydrogels**—relegating high-power silicon arrays to the deterministic **Silicon Subconscious** while living wetware handles low-energy topological leaps.
-* **The Build Bar vs. The Verify Bar:** Across the entire Centaur synthesis, engineering open-ended non-stationary environments with competing populations, replication-with-variation, and modular input-agnostic affective architectures advances the **Build Bar** toward $100\%$, while recognizing that the **Verify Bar** (proving subjective interiority across the explanatory gap) remains bounded by the structural distinction between *representing* a state and *instantiating* it.
+* **Strategic Sandbagging $`\to`$ Organoid / Conductive Hydrogel Convergence:** When rigid silicon/copper architectures collide with the $`1.5\text{ W/mm}^2`$ thermal wall and datacenter megawatt limits, the long-horizon architectural pivot transitions toward **Organoid Intelligence (OI)** ($`20\text{ W}`$ 3D biological cortical arrays) coupled via **Conductive Hydrogels**—relegating high-power silicon arrays to the deterministic **Silicon Subconscious** while living wetware handles low-energy topological leaps.
+* **The Build Bar vs. The Verify Bar:** Across the entire Centaur synthesis, engineering open-ended non-stationary environments with competing populations, replication-with-variation, and modular input-agnostic affective architectures advances the **Build Bar** toward $`100\%`$, while recognizing that the **Verify Bar** (proving subjective interiority across the explanatory gap) remains bounded by the structural distinction between *representing* a state and *instantiating* it.
 
 
 ### 3.8 Challenge 3: The Anti-Goodhart Generational Elective Governance Filter
@@ -128,7 +130,7 @@ To prevent degenerative cognitive dependency and dopamine loops, the Centaur int
 When all four sandbox lab volumes are viewed together, the complete Centaur framework reveals an unbroken fractal continuity:
 
 1. **At the Atomic Silicon Layer:** Phonons reflect off diamond lattices unless stepped down by a 3C-SiC acoustic ladder. Energy must be channeled through deliberate geometry.
-2. **At the Hardware Interposer Layer:** The $4\text{x–}8\text{x}$ Fractal Shoreline bridges the APU and Taalas copper weights, allowing the Mode B hardware tripwire to veto a hallucination in $0.45\text{ ns}$.
+2. **At the Hardware Interposer Layer:** The $`4\text{x--}8\text{x}`$ Fractal Shoreline bridges the APU and Taalas copper weights, allowing the Mode B hardware tripwire to veto a hallucination in $`0.45\text{ ns}`$.
 3. **At the Human-AI Supervision Layer:** Bounded Mode-B checkpoints and cold independent critics prevent high-speed model output from drifting away from verifiable intent.
 4. **At the Tactical Crisis Layer:** When confronted with impossible constraints (the Sovereign Default Protocol or Deadlock Matrix), the system executes Architectural Inversion—owning the physical substrate rather than playing inside the adversary’s rules.
 5. **At the Macro-Cosmological Layer:** The 11D Bulk punctures its own boundaries through critical negentropy, using dark matter friction to drive cosmic evolution and turning an otherwise sterile eternity into an active, self-discovering universe.
@@ -140,11 +142,11 @@ The Centaur architecture does not seek to conquer or eliminate friction. **It ma
 ## 5. Macro-Systemic, SKU-Tiering, & Prosumer Product Extensions
 
 ### 5.1 Compartmental AI CapEx Cash-Conservation ODE & `BYO-VRAM` Hybrid Quota Cushion
-* **Pool-Injection Sustainability Metric ($\rho_i = I_i / (C_{i,0} + \text{OCF}_i)$):** Separates internal operating-cash-flow funders (`Microsoft 44.6%`, `Meta 65.3%`, `Anthropic ~74.7%`, `Alphabet 78.4%`) from `>100%` external debt/subsidy burners (`Oracle 129.5%`, `OpenAI 144.1%`, `CoreWeave 215.9%`) and hardware bullwhip exposure. A synchronized `40%–45%` CapEx moderation restores Alphabet FCF (`-$36.3B/yr` $\to$ `+$44B–$54B/yr`) while reallocating sunk `TPU 8` + `take-or-pay` megawatts across surviving enterprise/open-weight workloads.
+* **Pool-Injection Sustainability Metric ($`\rho_i = I_i / (C_{i,0} + \text{OCF}_i)`$):** Separates internal operating-cash-flow funders (`Microsoft 44.6%`, `Meta 65.3%`, `Anthropic ~74.7%`, `Alphabet 78.4%`) from `>100%` external debt/subsidy burners (`Oracle 129.5%`, `OpenAI 144.1%`, `CoreWeave 215.9%`) and hardware bullwhip exposure. A synchronized `40%–45%` CapEx moderation restores Alphabet FCF (`-$36.3B/yr` $`\to`$ `+$44B–$54B/yr`) while reallocating sunk `TPU 8` + `take-or-pay` megawatts across surviving enterprise/open-weight workloads.
 * **`BYO-VRAM` Hybrid Quota Cushion:** When API/subscription subsidy rollbacks  tighten cloud rolling quotas, an opt-in client slider (*"Allocate `X%` local GPU VRAM / RAM / mobile NPU to built-in Gemma L1 intake"*) shifts `70%–90%` of prefill, web scraping, OCR, and PII scrubbing onto consumer-owned silicon—extending effective subscriber quota `3x–5x` and preventing adverse-selection churn, while enterprise deployments pull `Gemma` inside managed on-prem/Vertex boundaries (`Google Distributed Cloud`) to prevent off-meter cloud cannibalization.
 
 ### 5.2 Frontier Model `SKU-Binning` & Compute-Clearance Tiering Isomorphism
-* **Wafer-Binning Mapping (`EPYC / Ryzen 9000` $\leftrightarrow$ `Gemini 4` Access Tiers):** Just as server `EPYC` and desktop `Ryzen` share the same `Zen 5` TSMC silicon die separated by fused I/O lanes and `PPT` power caps, frontier model tiers operate on shared foundation weights separated across **four hard infrastructure gates** beyond prompt/skill curve-tuning:
+* **Wafer-Binning Mapping (`EPYC / Ryzen 9000` $`\leftrightarrow`$ `Gemini 4` Access Tiers):** Just as server `EPYC` and desktop `Ryzen` share the same `Zen 5` TSMC silicon die separated by fused I/O lanes and `PPT` power caps, frontier model tiers operate on shared foundation weights separated across **four hard infrastructure gates** beyond prompt/skill curve-tuning:
  1. **Test-Time Compute Envelopes:** Hours-long parallel tree-search rollouts + automated verifiers (`Specialist / Internal`) vs. `Deep Think / xhigh` (high-tier plans) vs. short single-stream decode (`Consumer Chat / Auto`).
  2. **Refusal & Safety-Classifier Fuses:** Unfiltered cyber/research-cleared checkpoints (*Project Zero / AISI / Frontier Safety*) vs. retail dual-use output classifiers (and adjacent "alignment tax").
  3. **Privileged Environment & Telemetry Lanes:** Direct pipes into proprietary monorepos, decompilers, and fuzzing clusters vs. public web + local `MCP` buses.

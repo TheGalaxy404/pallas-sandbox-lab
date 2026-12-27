@@ -77,7 +77,7 @@ Rather than scaling top-down statistical language predictors and hoping coherent
 4. **Layer 4 — The Anchor (High-to-Human Translator Gateway):**
    A dedicated multi-domain translation layer projects dense internal mathematical state down into concise natural language, verifiable code, and 2D/3D engineering schematics without semantic loss or rhetorical embellishment.
 
-### 2.2 Generational Progression (`Gen 1` $\to$ `Gen 6`)
+### 2.2 Generational Progression (`Gen 1` $`\to`$ `Gen 6`)
 * **Generations 1–2 (Narrow Deterministic & Reflex Layers):** Fast, bounded specialist modules enforcing syntax, arithmetic, physical constants, and deterministic circuit breakers with zero free-form hallucination budget.
 * **Generations 3–4 (World-Model & Critic Pairings):** Specialist generative planners paired with strictly detached cold critics that inspect raw diffs and measurements without inheriting persuasive conversation framing.
 * **Generation 4.5 (Translator Gateway Milestone):** Reliable bidirectional translation between internal formal/physical state representations and concise human-auditable receipts.
@@ -103,14 +103,14 @@ Before scaling compute, the mathematical architecture must close three internal 
 ### Phase 3 — Adversarial Reality Grounding (Physical Walls)
 Every conceptual architecture must survive collision against the physical substrate limits detailed in [Lab Vol. 1](01_silicon_and_thermal_physics.md):
 * **The Memory Wall:** Multi-gigabyte weight movement energy dominates arithmetic energy by orders of magnitude.
-* **Speed-of-Light Interconnect Latency:** On-package copper and waveguide transit delays ($\sim 5\text{–}7\text{ ps/mm}$) bound synchronous global coordination.
-* **Micro-Hotspot Thermal Flux:** Localized silicon power densities ($\ge 1.5\text{ W/mm}^2$) force spatially distributed, sparse, event-driven computation rather than monolithic dense activation.
+* **Speed-of-Light Interconnect Latency:** On-package copper and waveguide transit delays ($`\sim 5\text{--}7\text{ ps/mm}`$) bound synchronous global coordination.
+* **Micro-Hotspot Thermal Flux:** Localized silicon power densities ($`\ge 1.5\text{ W/mm}^2`$) force spatially distributed, sparse, event-driven computation rather than monolithic dense activation.
 
 ### Phase 4 — Sacrificial Triage (Deliberate Architectural Pruning)
-Biological nervous systems operate inside a strict $\sim 20\text{ W}$ metabolic power budget precisely because evolution executed **sacrificial triage**: shedding exact 10-digit floating-point arithmetic and lossless verbatim transcript recall in order to preserve dense associative compression, event-driven sparse firing, and fast causal anomaly detection.
+Biological nervous systems operate inside a strict $`\sim 20\text{ W}`$ metabolic power budget precisely because evolution executed **sacrificial triage**: shedding exact 10-digit floating-point arithmetic and lossless verbatim transcript recall in order to preserve dense associative compression, event-driven sparse firing, and fast causal anomaly detection.
 
 Silicon AI architectures face the same thermodynamic fork. Achieving real-time edge sovereignty requires deliberate structural sacrifices:
-* Trading quadratic $O(N^2)$ full-history attention for **bounded state-space recurrence** ($S_{t+1} = A S_t + B \Delta S_t$) paired with deterministic external pointer indices.
+* Trading quadratic $`O(N^2)`$ full-history attention for **bounded state-space recurrence** ($`S_{t+1} = A S_t + B \Delta S_t`$) paired with deterministic external pointer indices.
 * Trading monolithic FP32 weights for **4-bit micro-scaling** and sparse conditional routing.
 * Compressing verbose intermediate scratchpads into **lossy scalar summary cards** (`8-byte` state tags / compact Markdown ledgers) so hot working state fits cleanly inside on-die SRAM and consumer VRAM envelopes.
 
@@ -159,7 +159,9 @@ Most commercial conversational LLMs fail under adversarial pressure because thei
 
 The **`O.C.R.E.` Zero-Trust Execution Pipeline** enforces a strict four-stage state machine with a conditional token governor:
 
-$$\mathbf{Observe} \longrightarrow \mathbf{Collect} \longrightarrow \mathbf{Respond} \longrightarrow \mathbf{Elaborate\ (Conditional)} \longrightarrow \mathbf{Reset}$$
+```math
+\mathbf{Observe} \longrightarrow \mathbf{Collect} \longrightarrow \mathbf{Respond} \longrightarrow \mathbf{Elaborate\ (Conditional)} \longrightarrow \mathbf{Reset}
+```
 
 ```
  ┌────────────────────────────────────────────────────────────────────────┐

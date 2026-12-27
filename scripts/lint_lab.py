@@ -43,6 +43,7 @@ FORBIDDEN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("internal_node_acronyms", re.compile(r"\b(?:MG|LAG|DAG)\b")),
     ("external_shields_badge", re.compile(r"img\.shields\.io", re.I)),
     ("dangling_bold_marker", re.compile(r"^\*\*$", re.M)),
+    ("broken_gfm_math", re.compile(r"\[[^\]\n]*\$(?!`)[^\]\n]*\]|\bsub-\$(?!`)|(?<!\$)`[^`\n]*\\text\{")),
 )
 
 
