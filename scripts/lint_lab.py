@@ -1,0 +1,85 @@
+"""Strict zero-PII, zero-personal, zero-cognitive, zero-Module-4 linter for pallas-sandbox-lab.
+
+Zero third-party dependencies. Runs locally and in GitHub Actions CI.
+"""
+
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+
+REQUIRED_VOLUMES = (
+    "volumes/01_silicon_and_thermal_physics.md",
+    "volumes/02_tactical_sandboxes_and_inversions.md",
+    "volumes/03_11d_cosmology_and_info_physics.md",
+    "volumes/04_the_friction_paradox.md",
+)
+REQUIRED_COVERS = (
+    "covers/01_Cover_Silicon_And_Thermal_Physics.jpg",
+    "covers/02_Cover_Tactical_Sandboxes_And_Inversions.jpg",
+    "covers/03_Cover_11D_Cosmology_And_Info_Physics.jpg",
+    "covers/04_Cover_The_Friction_Paradox.jpg",
+)
+REQUIRED_ASSETS = (
+    "assets/11d_concentric_flow.jpg",
+    "assets/11d_manifold_eversion.jpg",
+    "assets/11d_cosmology_master.jpg",
+)
+
+FORBIDDEN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("file_uri", re.compile("file:" + "///", re.I)),
+    ("windows_drive_path", re.compile(r"(?<![A-Za-z0-9_])[A-Za-z]:\\")),
+    ("email_address", re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")),
+    ("uk_mobile", re.compile(r"\b07\d{3}\s?\d{6}\b")),
+    ("api_key", re.compile(r"(?:AIza[0-9A-Za-z_-]{35}|\bsk-(?:proj-|ant-)?[A-Za-z0-9_-]{20,}\b)")),
+    ("module4_ref", re.compile(r"\bModule\s*4\b|04_CENTAUR", re.I)),
+    ("internal_archive_ref", re.compile(r"\bL\d{4,6}\b|Screenshot_2026|\.dotx\b|\.docx\b", re.I)),
+    ("personal_cognitive_or_bio", re.compile(r"\bADHD\b|autis|neurodiverg|neurotyp|psychometric|\bIQ\b|dual-battery|Mental\s+DLSS|4D\s+visuospatial|thermal\s+checkerboard|visual\s+arts|academic\s+credentials|10-hour\s+offline|smart\s?watch|welfare\s+checksum|sleep\s+deprivation|childhood\s+scenes|amygdala\s+anxiety|sugar\s+crav", re.I)),
+    ("internal_node_acronyms", re.compile(r"\b(?:MG|LAG|DAG)\b")),
+    ("external_shields_badge", re.compile(r"img\.shields\.io", re.I)),
+    ("dangling_bold_marker", re.compile(r"^\*\*$", re.M)),
+)
+
+
+def main() -> int:
+    errors: list[str] = []
+    for rel in REQUIRED_VOLUMES + REQUIRED_COVERS + REQUIRED_ASSETS:
+        if not (ROOT_DIR / rel).is_file():
+            errors.append(f"Missing required file: {rel}")
+
+    skip_dirs = {".git", "__pycache__", ".venv"}
+    for path in sorted(ROOT_DIR.rglob("*")):
+        if any(part in skip_dirs for part in path.parts) or not path.is_file():
+            continue
+        rel = path.relative_to(ROOT_DIR).as_posix()
+        if path.suffix.lower() == ".tmp":
+            errors.append(f"Stray temporary file: {rel}")
+            continue
+        if path.suffix.lower() not in {".md", ".py", ".yml", ".yaml", ".txt"} and path.name not in (".gitignore", "LICENSE"):
+            continue
+        raw = path.read_bytes()
+        if raw.startswith(b"\xef\xbb\xbf"):
+            errors.append(f"{rel}: contains UTF-8 BOM")
+        if rel == "scripts/lint_lab.py":
+            continue
+        text = raw.decode("utf-8", errors="replace")
+        for label, pat in FORBIDDEN_PATTERNS:
+            for m in pat.finditer(text):
+                line_no = text.count("\n", 0, m.start()) + 1
+                errors.append(f"{rel}:L{line_no} matched forbidden rule '{label}': {m.group(0)!r}")
+
+    if errors:
+        print(f"LAB LINT FAILED ({len(errors)} issue(s)):")
+        for e in errors[:60]:
+            print(f" - {e}")
+        return 1
+
+    print("LAB LINT PASSED: 4/4 sanitized volumes, 4/4 covers, 3/3 11D assets, 0 PII/workplace/cognitive/Module-4/archive hits.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
