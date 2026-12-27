@@ -4,13 +4,13 @@
 [![License: CC BY 4.0](docs/badges/license-cc-by-4.svg)](LICENSE)
 [![Scope: TRL 1-2 Sandbox](docs/badges/trl-conceptual.svg)](#future-season-arcs-4-deep-dive-volumes)
 
-**Six deep-dive conceptual volumes previewing future *Programming Pallas Cat* seasons** — spanning 2.5D heterogeneous silicon physics, tactical multi-agent deadlocks, speculative 11D cosmology, the Friction Paradox, grounded AI self-training architectures, and side-by-side "Lucky Guesses" spin-offs.
+**Six deep-dive conceptual volumes previewing future *Programming Pallas Cat* seasons—plus a Special Bonus "Director's Commentary" volume** chronicling the real multi-agent review bus (`MG-C`, `DAG-N`, `DAG-O`, `DAG-C`, and `PIP`) behind `constellation-eval`.
 
 > **Epistemic & TRL Boundary:** Every volume in this repository is a **conceptual architecture or speculative `/sandbox` & `/theory` thought experiment (`TRL 1–2`)**, kept strictly separate from the empirical, code-verified benchmarks in [**`constellation-eval`**](https://github.com/TheGalaxy404/constellation-eval). All personal, biographical, workplace, and cognitive material has been excluded and verified by automated CI ([`scripts/lint_lab.py`](scripts/lint_lab.py)).
 
 ---
 
-## Future Season Arcs (6 Deep-Dive Volumes)
+## Future Season Arcs (6 Deep-Dive Volumes + 1 Special Bonus)
 
 Each dense volume is sized as its own standalone future comic season:
 
@@ -60,7 +60,16 @@ Each dense volume is sized as its own standalone future comic season:
         <img src="covers/06_Cover_Lucky_Guesses_And_Spinoffs.jpg" alt="Lab Volume 6: Lucky Guesses and Spin-Offs" width="320" /><br />
         <b>Lab Vol. 6: Lucky Guesses &amp; Spin-Offs</b>
       </a><br />
-      <sub>Side-by-side breakdown of 22 real-world AI, silicon, security, and physics convergences vs. the <i>Programming Pallas Cat</i> studio take, plus 8 dev-hardware bonus tropes (~15 KB).</sub>
+      <sub>Side-by-side breakdown of 22 real-world AI, silicon, security, and physics convergences vs. the <i>Programming Pallas Cat</i> studio take, plus 8 dev-hardware bonus tropes (~17 KB).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="volumes/07_the_review_bus_chronicles.md">
+        <img src="covers/07_Cover_The_Review_Bus_Chronicles.jpg" alt="Lab Volume 7 Special Bonus: The Review-Bus Chronicles" width="320" /><br />
+        <b>Special Bonus • Lab Vol. 7: The Review-Bus Chronicles</b>
+      </a><br />
+      <sub>Behind-the-scenes "Director's Commentary" on the 5-monitor desk (<code>MG-C</code>, <code>DAG-N</code>, <code>DAG-O</code>, <code>DAG-C</code>, <code>PIP</code>), 6 Bus Rules, and real dispatches <code>[#001]–[#037]</code> behind <code>constellation-eval</code> (~12 KB).</sub>
     </td>
   </tr>
 </table>
