@@ -4,13 +4,13 @@
 [![License: CC BY 4.0](docs/badges/license-cc-by-4.svg)](LICENSE)
 [![Scope: TRL 1-2 Sandbox](docs/badges/trl-conceptual.svg)](#future-season-arcs-4-deep-dive-volumes)
 
-**Five deep-dive conceptual volumes previewing future *Programming Pallas Cat* seasons** — spanning 2.5D heterogeneous silicon physics, tactical multi-agent deadlocks, speculative 11D cosmology, the Friction Paradox, and grounded AI self-training architectures.
+**Six deep-dive conceptual volumes previewing future *Programming Pallas Cat* seasons** — spanning 2.5D heterogeneous silicon physics, tactical multi-agent deadlocks, speculative 11D cosmology, the Friction Paradox, grounded AI self-training architectures, and side-by-side "Lucky Guesses" spin-offs.
 
 > **Epistemic & TRL Boundary:** Every volume in this repository is a **conceptual architecture or speculative `/sandbox` & `/theory` thought experiment (`TRL 1–2`)**, kept strictly separate from the empirical, code-verified benchmarks in [**`constellation-eval`**](https://github.com/TheGalaxy404/constellation-eval). All personal, biographical, workplace, and cognitive material has been excluded and verified by automated CI ([`scripts/lint_lab.py`](scripts/lint_lab.py)).
 
 ---
 
-## Future Season Arcs (5 Deep-Dive Volumes)
+## Future Season Arcs (6 Deep-Dive Volumes)
 
 Each dense volume is sized as its own standalone future comic season:
 
@@ -48,12 +48,19 @@ Each dense volume is sized as its own standalone future comic season:
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2">
+    <td align="center" width="50%">
       <a href="volumes/05_grounded_ai_architectures_and_self_training.md">
         <img src="covers/05_Cover_Grounded_AI_And_Self_Training.jpg" alt="Lab Volume 5: Grounded AI Architectures and Self-Training Tradeoffs" width="320" /><br />
         <b>Lab Vol. 5: Grounded AI &amp; Self-Training</b>
       </a><br />
-      <sub>Self-training upsides vs. model collapse, 6-Gen bottom-up physics-grounded collectives, 4-Phase sacrificial triage, <code>O.C.R.E.</code> loops, and <code>2×2</code> RLHF tone-vs.-spine decoupling (~20 KB).</sub>
+      <sub>Self-training upsides vs. model collapse, 6-Gen bottom-up physics-grounded collectives, 4-Phase sacrificial triage, <code>O.C.R.E.</code> loops, and <code>2×2</code> RLHF tone-vs.-spine decoupling (~30 KB).</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="volumes/06_lucky_guesses_and_spinoffs.md">
+        <img src="covers/06_Cover_Lucky_Guesses_And_Spinoffs.jpg" alt="Lab Volume 6: Lucky Guesses and Spin-Offs" width="320" /><br />
+        <b>Lab Vol. 6: Lucky Guesses &amp; Spin-Offs</b>
+      </a><br />
+      <sub>Side-by-side breakdown of 22 real-world AI, silicon, security, and physics convergences vs. the <i>Programming Pallas Cat</i> studio take, plus 8 dev-hardware bonus tropes (~15 KB).</sub>
     </td>
   </tr>
 </table>
