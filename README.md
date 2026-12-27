@@ -4,13 +4,13 @@
 [![License: CC BY 4.0](docs/badges/license-cc-by-4.svg)](LICENSE)
 [![Scope: TRL 1-2 Sandbox](docs/badges/trl-conceptual.svg)](#future-season-arcs-4-deep-dive-volumes)
 
-**Four deep-dive conceptual volumes previewing future *Programming Pallas Cat* seasons** — spanning 2.5D heterogeneous silicon physics, tactical multi-agent deadlocks, speculative 11D cosmology, and the Friction Paradox.
+**Five deep-dive conceptual volumes previewing future *Programming Pallas Cat* seasons** — spanning 2.5D heterogeneous silicon physics, tactical multi-agent deadlocks, speculative 11D cosmology, the Friction Paradox, and grounded AI self-training architectures.
 
 > **Epistemic & TRL Boundary:** Every volume in this repository is a **conceptual architecture or speculative `/sandbox` & `/theory` thought experiment (`TRL 1–2`)**, kept strictly separate from the empirical, code-verified benchmarks in [**`constellation-eval`**](https://github.com/TheGalaxy404/constellation-eval). All personal, biographical, workplace, and cognitive material has been excluded and verified by automated CI ([`scripts/lint_lab.py`](scripts/lint_lab.py)).
 
 ---
 
-## Future Season Arcs (4 Deep-Dive Volumes)
+## Future Season Arcs (5 Deep-Dive Volumes)
 
 Each dense volume is sized as its own standalone future comic season:
 
@@ -45,6 +45,15 @@ Each dense volume is sized as its own standalone future comic season:
         <b>Lab Vol. 4: The Friction Paradox</b>
       </a><br />
       <sub>Velocity vs. intent, Liouville &amp; Landauer irreversibility, "Pine vs. Oak" context economics, and BYO-VRAM / detached-critic UX (~20 KB).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="volumes/05_grounded_ai_architectures_and_self_training.md">
+        <img src="covers/05_Cover_Grounded_AI_And_Self_Training.jpg" alt="Lab Volume 5: Grounded AI Architectures and Self-Training Tradeoffs" width="320" /><br />
+        <b>Lab Vol. 5: Grounded AI &amp; Self-Training</b>
+      </a><br />
+      <sub>Self-training upsides vs. model collapse, 6-Gen bottom-up physics-grounded collectives, 4-Phase sacrificial triage, <code>O.C.R.E.</code> loops, and <code>2×2</code> RLHF tone-vs.-spine decoupling (~20 KB).</sub>
     </td>
   </tr>
 </table>
