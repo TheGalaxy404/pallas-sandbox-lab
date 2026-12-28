@@ -7,6 +7,8 @@
 **Six deep-dive conceptual volumes previewing future *Programming Pallas Cat* seasons—plus a Special Bonus "Director's Commentary" volume** chronicling the real multi-agent review bus (`MG-C`, `DAG-N`, `DAG-O`, `DAG-C`, and `PIP`) behind `constellation-eval`.
 
 > **Epistemic & TRL Boundary:** Every volume in this repository is a **conceptual architecture or speculative `/sandbox` & `/theory` thought experiment (`TRL 1–2`)**, kept strictly separate from the empirical, code-verified benchmarks in [**`constellation-eval`**](https://github.com/TheGalaxy404/constellation-eval). All personal, biographical, workplace, and cognitive material has been excluded and verified by automated CI ([`scripts/lint_lab.py`](scripts/lint_lab.py)).
+>
+> **Origin & Reading Note:** Early crisis-simulation volumes (such as Volume 2) began as interactive AI crisis case studies generated natively inside Google Search AI Mode under hard constraints, paired with automated post-run examiner breakdowns of reasoning patterns and blind spots. Moving those workflows into a standalone chat app—where those tracking loops did not exist—prompted building the portable plain-text Markdown skill and ledger architecture now published in [`centaur-skills`](https://github.com/TheGalaxy404/centaur-skills) and verified empirically in [`constellation-eval`](https://github.com/TheGalaxy404/constellation-eval).
 
 ---
 
