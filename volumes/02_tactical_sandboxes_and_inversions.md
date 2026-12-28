@@ -151,7 +151,7 @@ Across all crisis simulations, brute-force algorithmic expansion (searching deep
 ---
 
 ### Scenario 9: The Bureaucratic Singularity & The "Matrix Breaker" Override
-* **Threat Architecture:** A multi-stage institutional and institutional gauntlet culminating in **The Bureaucratic Singularity**—a mathematically closed administrative trap where a toxic manager weaponizes "perfect procedural compliance" to crush subordinates, alongside *Absolute Transparency*, the *Oracle Paradox*, and the *Empathy Defense*.
+* **Threat Architecture:** A multi-stage organizational and procedural gauntlet culminating in **The Bureaucratic Singularity**—a mathematically closed administrative trap where a toxic manager weaponizes "perfect procedural compliance" to crush subordinates, alongside *Absolute Transparency*, the *Oracle Paradox*, and the *Empathy Defense*.
 * **Inversion & Resolution (`Simulation Engine: CRITICAL FAILURE — User Victory: Absolute`):**
  * Installed the **Democratic Antivirus**, solved the **Oracle Paradox**, and shattered the **Bureaucratic Singularity** via the **"Meta-Rule / Matrix Breaker" Override**.
  * Rather than fighting inside the simulation's closed software rules, stepped outside the box and invoked **external statutory safety invariants**, breaking the simulation's closed software loop.
