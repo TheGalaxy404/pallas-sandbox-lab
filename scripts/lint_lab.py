@@ -40,6 +40,9 @@ FORBIDDEN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("windows_drive_path", re.compile(r"(?<![A-Za-z0-9_])[A-Za-z]:\\")),
     ("email_address", re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")),
     ("uk_mobile", re.compile(r"\b07\d{3}\s?\d{6}\b")),
+    ("uk_reg_plate", re.compile(r"\b[A-HJ-PR-Y]{2}\d{2}\s?[A-HJ-PR-Z]{3}\b")),
+    ("uk_postcode", re.compile(r"\b(?:[A-Z]{1,2}\d[A-Z\d]?\s?\d[ABD-HJLNP-UW-Z]{2})\b")),
+    ("uk_ni_number", re.compile(r"\b[A-CEGHJ-PR-TW-Z]{2}\s?\d{2}\s?\d{2}\s?\d{2}\s?[A-D]\b")),
     ("api_key", re.compile(r"(?:AIza[0-9A-Za-z_-]{35}|\bsk-(?:proj-|ant-)?[A-Za-z0-9_-]{20,}\b)")),
     ("module4_ref", re.compile(r"\bModule\s*4\b|04_CENTAUR", re.I)),
     ("internal_archive_ref", re.compile(r"\bL\d{4,6}\b|Screenshot_2026|\.dotx\b|\.docx\b", re.I)),
@@ -65,7 +68,7 @@ def main() -> int:
         if path.suffix.lower() == ".tmp":
             errors.append(f"Stray temporary file: {rel}")
             continue
-        if path.suffix.lower() not in {".md", ".py", ".yml", ".yaml", ".txt"} and path.name not in (".gitignore", "LICENSE"):
+        if path.suffix.lower() not in {".md", ".py", ".yml", ".yaml", ".txt", ".json"} and path.name not in (".gitignore", "LICENSE"):
             continue
         raw = path.read_bytes()
         if raw.startswith(b"\xef\xbb\xbf"):
