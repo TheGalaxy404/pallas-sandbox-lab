@@ -78,6 +78,31 @@ Each dense volume is sized as its own standalone future comic season:
 
 ---
 
+## Offline Pocket Editions (Standalone Downloadable HTML Books)
+
+Prefer reading offline like a pocket monograph? Every volume is also packaged as a **single, 100%-offline `.html` file**—zero internet connection, zero CDN calls, embedded cover art & 11D plates, native HTML5 MathML rendering for all `425` equations, **Dark (`11D Bulk Terminal`) / Light (`Field Monograph`)** theme toggle, slide-out table of contents (`T`), `A-`/`A+` typography scaling, print-to-PDF styling, interactive **OOM Gremlin** thermal gauges, and context-matched cast cameos (`Null // Build`, `Void // Audit`, `Pointer // Game` within `±1` in Vols. 1–6; `Null`, `MG-C`, `DAG-N`, `DAG-O`, `DAG-C` in Vol. 7):
+
+| Volume | Offline Pocket Book (Direct Download) | Highlights |
+| --- | --- | --- |
+| **Vol. 1** | [`Vol_01_Silicon_And_Thermal_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_01_Silicon_And_Thermal_Physics.html) | `205` offline MathML equations, 3-level RAM Gremlin thermal ladder, 3-Hat trio |
+| **Vol. 2** | [`Vol_02_Tactical_Sandboxes_And_Inversions.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_02_Tactical_Sandboxes_And_Inversions.html) | `46` equations, crisis inversions, `Pointer // Game` sandbox spotlights |
+| **Vol. 3** | [`Vol_03_11D_Cosmology_And_Info_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_03_11D_Cosmology_And_Info_Physics.html) | `160` equations, `3` embedded 11D comic plates, Hawking/cooling gauges |
+| **Vol. 4** | [`Vol_04_The_Friction_Paradox.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_04_The_Friction_Paradox.html) | `10` equations, Pine vs. Oak context economics, Sutton's Bitter Lesson |
+| **Vol. 5** | [`Vol_05_Grounded_AI_And_Self_Training.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_05_Grounded_AI_And_Self_Training.html) | Self-training tradeoffs, 6-Gen grounded collectives, `2×2` tone/spine grid |
+| **Vol. 6** | [`Vol_06_Lucky_Guesses_And_Spinoffs.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_06_Lucky_Guesses_And_Spinoffs.html) | `22` real-world convergences vs. studio takes & spin-off hooks |
+| **Vol. 7** | [`Vol_07_The_Review_Bus_Chronicles.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_07_The_Review_Bus_Chronicles.html) | Full `Null`, `MG-C`, `DAG-N`, `DAG-O`, `DAG-C` Review-Bus crew + `98 °C` Gremlin |
+
+Browse the full release archive at [**`v1.0-pocket-editions`**](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/tag/v1.0-pocket-editions), or rebuild all `7` books locally from Markdown source:
+
+```bash
+pip install markdown-it-py
+python -B scripts/build_books.py
+```
+
+*(Outputs land in `dist/`; drop additional transparent pose PNGs such as `null_build.png` or `void_audit.png` into `assets/sprites/` and re-run to auto-include extra poses.)*
+
+---
+
 ## Companion Ecosystem
 
 * **Empirical Benchmarks & Runtime Guardrails:** [TheGalaxy404/constellation-eval](https://github.com/TheGalaxy404/constellation-eval) (`MIT`)

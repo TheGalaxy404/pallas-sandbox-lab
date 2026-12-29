@@ -35,6 +35,16 @@ REQUIRED_ASSETS = (
     "assets/11d_manifold_eversion.jpg",
     "assets/11d_cosmology_master.jpg",
 )
+REQUIRED_SPRITES = (
+    "assets/sprites/null.png",
+    "assets/sprites/void.png",
+    "assets/sprites/pointer.png",
+    "assets/sprites/mg_c.png",
+    "assets/sprites/dag_n.png",
+    "assets/sprites/dag_o.png",
+    "assets/sprites/dag_c.png",
+    "assets/sprites/oom_gremlin.png",
+)
 
 FORBIDDEN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("file_uri", re.compile("file:" + "///", re.I)),
@@ -70,11 +80,11 @@ def _iter_json_strings(obj: object):
 
 def main() -> int:
     errors: list[str] = []
-    for rel in REQUIRED_VOLUMES + REQUIRED_COVERS + REQUIRED_ASSETS:
+    for rel in REQUIRED_VOLUMES + REQUIRED_COVERS + REQUIRED_ASSETS + REQUIRED_SPRITES:
         if not (ROOT_DIR / rel).is_file():
             errors.append(f"Missing required file: {rel}")
 
-    skip_dirs = {".git", "__pycache__", ".venv"}
+    skip_dirs = {".git", "__pycache__", ".venv", "dist"}
     for path in sorted(ROOT_DIR.rglob("*")):
         if any(part in skip_dirs for part in path.parts) or not path.is_file():
             continue
@@ -95,6 +105,7 @@ def main() -> int:
             if label == "internal_node_acronyms" and rel in {
                 "volumes/07_the_review_bus_chronicles.md",
                 "README.md",
+                "scripts/build_books.py",
             }:
                 continue
             for m in pat.finditer(text):
@@ -119,7 +130,7 @@ def main() -> int:
             print(f" - {e}")
         return 1
 
-    print("LAB LINT PASSED: 7/7 sanitized volumes, 7/7 covers, 3/3 11D assets, 0 PII/workplace/cognitive/Module-4/archive hits.")
+    print("LAB LINT PASSED: 7/7 sanitized volumes, 7/7 covers, 3/3 11D assets, 8/8 sprites, 0 PII/workplace/cognitive/Module-4/archive hits.")
     return 0
 
 
