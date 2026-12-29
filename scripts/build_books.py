@@ -674,7 +674,8 @@ def _render_markdown_with_math(md_text: str, lab_root: Path) -> tuple[str, list[
             return m.group(0)
         if src.startswith(_ALLOWED_IMG_PREFIXES):
             src = _inline_image_data_uri(src, lab_root)
-        return f"{prefix}{src}{suffix}"
+            return f"{prefix}{src}{suffix}"
+        raise ValueError(f"Offline pocket book forbids non-inlined external or unrecognized image src: {src!r}")
 
     rendered = re.sub(r'(<img\b[^>]*\bsrc=")([^"]+)(")', _repl_img, rendered)
     rendered = rendered.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
@@ -2043,7 +2044,7 @@ def build_volume(idx: int, lab_root: Path, all_packs: dict[str, list[dict[str, s
     out_path.write_text(page, encoding="utf-8")
 
     leaked_tex = re.findall(r"\\(?:frac|text|approx|times|cdot|sqrt|Delta|omega|theta|tau|hbar|ell|implies|propto)\b", body_html)
-    broken_imgs = re.findall(r'<img[^>]+src="\.\./', page)
+    broken_imgs = re.findall(r'<img\b[^>]*\bsrc="(?!data:image/)([^"]+)"', page)
     return {
         "vol": vol_num,
         "mode": cast_mode,

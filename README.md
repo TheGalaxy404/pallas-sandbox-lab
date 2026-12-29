@@ -2,7 +2,7 @@
 
 [![Lab Linter CI](https://github.com/TheGalaxy404/pallas-sandbox-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/TheGalaxy404/pallas-sandbox-lab/actions/workflows/ci.yml)
 [![License: CC BY 4.0](docs/badges/license-cc-by-4.svg)](LICENSE)
-[![Scope: TRL 1-2 Sandbox](docs/badges/trl-conceptual.svg)](#future-season-arcs-4-deep-dive-volumes)
+[![Scope: TRL 1-2 Sandbox](docs/badges/trl-conceptual.svg)](#future-season-arcs-6-deep-dive-volumes--1-special-bonus)
 
 **Six deep-dive conceptual volumes previewing future *Programming Pallas Cat* seasons—plus a Special Bonus "Director's Commentary" volume** chronicling the real multi-agent review bus (`MG-C`, `DAG-N`, `DAG-O`, `DAG-C`, and `PIP`) behind `constellation-eval`.
 
@@ -109,6 +109,8 @@ python -B scripts/build_books.py
 * **Generalized 6-Skill Markdown Pack & Templates:** [TheGalaxy404/centaur-skills](https://github.com/TheGalaxy404/centaur-skills) (`MIT`)
 * **Published Comic Series (`Skill Origins` & `Season 1`):** [TheGalaxy404/programming-pallas-cat](https://github.com/TheGalaxy404/programming-pallas-cat) (`CC-BY-4.0`)
 
-## License
+## License & Colophon
 
 All conceptual essays, diagrams, and Pallas Cat teaser covers in this repository are licensed under **Creative Commons Attribution 4.0 International (`CC-BY-4.0`)** (`LICENSE`).
+
+*Colophon: Authored as a 50/50 collaboration between the human operator (`TheGalaxy404`) and the multi-agent desktop/mobile review-bus crew chronicled in Volume 7 (with zero unreviewed bot commits on `main`).*
