@@ -5,6 +5,7 @@ Zero third-party dependencies. Runs locally and in GitHub Actions CI.
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -41,8 +42,8 @@ FORBIDDEN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("email_address", re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")),
     ("uk_mobile", re.compile(r"\b07\d{3}\s?\d{6}\b")),
     ("uk_reg_plate", re.compile(r"\b[A-HJ-PR-Y]{2}\d{2}\s?[A-HJ-PR-Z]{3}\b")),
-    ("uk_postcode", re.compile(r"\b(?:[A-Z]{1,2}\d[A-Z\d]?\s?\d[ABD-HJLNP-UW-Z]{2})\b")),
-    ("uk_ni_number", re.compile(r"\b[A-CEGHJ-PR-TW-Z]{2}\s?\d{2}\s?\d{2}\s?\d{2}\s?[A-D]\b")),
+    ("uk_postcode", re.compile(r"\b(?:[A-Z]{1,2}\d[A-Z\d]?\s?\d[ABD-HJLNP-UW-Z]{2})\b", re.I)),
+    ("uk_ni_number", re.compile(r"\b[A-CEGHJ-PR-TW-Z]{2}\s?\d{2}\s?\d{2}\s?\d{2}\s?[A-D]\b", re.I)),
     ("api_key", re.compile(r"(?:AIza[0-9A-Za-z_-]{35}|\bsk-(?:proj-|ant-)?[A-Za-z0-9_-]{20,}\b)")),
     ("module4_ref", re.compile(r"\bModule\s*4\b|04_CENTAUR", re.I)),
     ("internal_archive_ref", re.compile(r"\bL\d{4,6}\b|Screenshot_2026|\.dotx\b|\.docx\b", re.I)),
@@ -52,6 +53,19 @@ FORBIDDEN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("dangling_bold_marker", re.compile(r"^\*\*$", re.M)),
     ("broken_gfm_math", re.compile(r"\[[^\]\n]*\$(?!`)[^\]\n]*\]|\bsub-\$(?!`)|(?<!\$)`[^`\n]*\\text\{")),
 )
+
+
+def _iter_json_strings(obj: object):
+    if isinstance(obj, str):
+        yield obj
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            if isinstance(k, str):
+                yield k
+            yield from _iter_json_strings(v)
+    elif isinstance(obj, list):
+        for item in obj:
+            yield from _iter_json_strings(item)
 
 
 def main() -> int:
@@ -76,6 +90,7 @@ def main() -> int:
         if rel == "scripts/lint_lab.py":
             continue
         text = raw.decode("utf-8", errors="replace")
+        matched_labels: set[str] = set()
         for label, pat in FORBIDDEN_PATTERNS:
             if label == "internal_node_acronyms" and rel in {
                 "volumes/07_the_review_bus_chronicles.md",
@@ -85,6 +100,18 @@ def main() -> int:
             for m in pat.finditer(text):
                 line_no = text.count("\n", 0, m.start()) + 1
                 errors.append(f"{rel}:L{line_no} matched forbidden rule '{label}': {m.group(0)!r}")
+                matched_labels.add(label)
+        if path.suffix.lower() == ".json":
+            try:
+                parsed = json.loads(text)
+            except Exception:
+                parsed = None
+            if parsed is not None:
+                for val in _iter_json_strings(parsed):
+                    for label, pat in FORBIDDEN_PATTERNS:
+                        if label not in matched_labels and pat.search(val):
+                            errors.append(f"{rel}:json_decoded matched forbidden rule '{label}'")
+                            matched_labels.add(label)
 
     if errors:
         print(f"LAB LINT FAILED ({len(errors)} issue(s)):")
