@@ -50,9 +50,9 @@ FORBIDDEN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("file_uri", re.compile("file:" + "///", re.I)),
     ("windows_drive_path", re.compile(r"(?<![A-Za-z0-9_])[A-Za-z]:\\")),
     ("email_address", re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")),
-    ("uk_mobile", re.compile(r"\b07\d{3}\s?\d{6}\b")),
-    ("uk_reg_plate", re.compile(r"\b[A-HJ-PR-Y]{2}\d{2}\s?[A-HJ-PR-Z]{3}\b")),
-    ("uk_postcode", re.compile(r"\b(?:[A-Z]{1,2}\d[A-Z\d]?\s?\d[ABD-HJLNP-UW-Z]{2})\b", re.I)),
+    ("uk_mobile", re.compile(r"\b07\d{3}[\s_-]?\d{6}\b")),
+    ("uk_reg_plate", re.compile(r"\b[A-HJ-PR-Y]{2}\d{2}[\s_-]?[A-HJ-PR-Z]{3}\b")),
+    ("uk_postcode", re.compile(r"\b(?:[A-Z]{1,2}\d[A-Z\d]?[\s_-]?\d[ABD-HJLNP-UW-Z]{2})\b", re.I)),
     ("uk_ni_number", re.compile(r"\b[A-CEGHJ-PR-TW-Z]{2}\s?\d{2}\s?\d{2}\s?\d{2}\s?[A-D]\b", re.I)),
     ("api_key", re.compile(r"(?:AIza[0-9A-Za-z_-]{35}|\bsk-(?:proj-|ant-)?[A-Za-z0-9_-]{20,}\b)")),
     ("module4_ref", re.compile(r"\bModule\s*4\b|04_CENTAUR", re.I)),
@@ -86,9 +86,10 @@ def main() -> int:
 
     skip_dirs = {".git", "__pycache__", ".venv", "dist"}
     for path in sorted(ROOT_DIR.rglob("*")):
-        if any(part in skip_dirs for part in path.parts) or not path.is_file():
+        rel_path = path.relative_to(ROOT_DIR)
+        if any(part in skip_dirs for part in rel_path.parts) or not path.is_file():
             continue
-        rel = path.relative_to(ROOT_DIR).as_posix()
+        rel = rel_path.as_posix()
         if path.suffix.lower() == ".tmp":
             errors.append(f"Stray temporary file: {rel}")
             continue

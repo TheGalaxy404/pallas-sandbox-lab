@@ -317,10 +317,14 @@ class _TexParser:
         while self.pos < self.n and self.src[self.pos].isspace():
             self.pos += 1
 
-    def _read_group_raw(self) -> str:
+    def _read_group_raw(self, required: bool = True) -> str:
         self._skip_ws()
         if self.pos >= self.n:
+            if required:
+                raise ValueError(f"Unexpected end of TeX input while reading group in {self.src!r}")
             return ""
+        if self.src[self.pos] == "}":
+            raise ValueError(f"Unexpected '}}' while reading TeX group at pos {self.pos} in {self.src!r}")
         if self.src[self.pos] == "{":
             self.pos += 1
             depth = 1
@@ -339,7 +343,7 @@ class _TexParser:
                         self.pos += 1
                         return out
                 self.pos += 1
-            return self.src[start : self.pos]
+            raise ValueError(f"Unclosed '{{' in TeX expression: {self.src!r}")
         if self.src[self.pos] == "\\":
             start = self.pos
             self.pos += 1
@@ -418,10 +422,11 @@ class _TexParser:
                 idx_html = None
                 if self.pos < self.n and self.src[self.pos] == "[":
                     end_b = self.src.find("]", self.pos + 1)
-                    if end_b != -1:
-                        idx_raw = self.src[self.pos + 1 : end_b]
-                        self.pos = end_b + 1
-                        idx_html = _TexParser(idx_raw).parse_seq()
+                    if end_b == -1:
+                        raise ValueError(f"Unclosed '[' in \\sqrt optional index: {self.src!r}")
+                    idx_raw = self.src[self.pos + 1 : end_b]
+                    self.pos = end_b + 1
+                    idx_html = _TexParser(idx_raw).parse_seq()
                 body_raw = self._read_group_raw()
                 body = _TexParser(body_raw).parse_seq()
                 if idx_html is not None:
@@ -493,7 +498,11 @@ class _TexParser:
 
 
 def tex_to_mathml(tex: str, display: bool = False) -> str:
-    body = _TexParser(tex.strip()).parse_seq()
+    parser = _TexParser(tex.strip())
+    body = parser.parse_seq()
+    parser._skip_ws()
+    if parser.pos < parser.n:
+        raise ValueError(f"Unconsumed trailing TeX token at pos {parser.pos} ({parser.src[parser.pos:]!r}) in {tex!r}")
     disp = ' display="block"' if display else ""
     cls = "math-block" if display else "math-inline"
     return f'<math xmlns="http://www.w3.org/1998/Math/MathML"{disp} class="{cls}">{body}</math>'
@@ -522,14 +531,58 @@ def _file_data_uri(target: Path) -> str:
     return f"data:{mime};base64,{b64}"
 
 
+_ALLOWED_IMG_PREFIXES = ("../assets/", "../covers/", "assets/", "covers/")
+_SAFE_WIDTH_RE = re.compile(r"^\d+(?:%|px)?$")
+_CENTER_P_RE = re.compile(r'(?is)<p\s+align="center"\s*>(.*?)</p>')
+_STRICT_IMG_TAG_RE = re.compile(r"(?is)<img\b([^>]*?)/?>")
+_IMG_ATTR_RE = re.compile(r'\b([a-zA-Z0-9_-]+)\s*=\s*"([^"]*)"')
+
+
 def _inline_image_data_uri(rel_src: str, lab_root: Path) -> str:
-    cleaned = rel_src.lstrip("./")
+    if not rel_src.startswith(_ALLOWED_IMG_PREFIXES):
+        raise ValueError(f"Disallowed inline image path prefix: {rel_src!r}")
+    cleaned = rel_src
     if cleaned.startswith("../"):
         cleaned = cleaned[3:]
-    target = (lab_root / cleaned).resolve()
+    elif cleaned.startswith("./"):
+        cleaned = cleaned[2:]
+    root_resolved = lab_root.resolve()
+    target = (root_resolved / cleaned).resolve()
+    if not target.is_relative_to(root_resolved):
+        raise ValueError(f"Image path escapes lab root: {rel_src!r} -> {target}")
     if not target.is_file():
-        return rel_src
+        raise FileNotFoundError(f"Missing offline image asset: {rel_src!r} -> {target}")
     return _file_data_uri(target)
+
+
+def _render_safe_centered_figure(inner_html: str, lab_root: Path) -> str | None:
+    """Allowlist strictly safe <p align="center"><img .../></p> figure blocks while keeping MarkdownIt html=False."""
+    remainder = inner_html
+    imgs_out: list[str] = []
+    for m in _STRICT_IMG_TAG_RE.finditer(inner_html):
+        attr_blob = m.group(1)
+        attrs = dict(_IMG_ATTR_RE.findall(attr_blob))
+        leftover = _IMG_ATTR_RE.sub("", attr_blob).strip()
+        if leftover or not attrs or not set(attrs.keys()).issubset({"src", "alt", "width"}):
+            return None
+        src = attrs.get("src", "").strip()
+        if not src.startswith(_ALLOWED_IMG_PREFIXES):
+            return None
+        uri = _inline_image_data_uri(src, lab_root)
+        alt_esc = html.escape(attrs.get("alt", ""), quote=True)
+        width_raw = attrs.get("width", "").strip()
+        width_attr = ""
+        if width_raw:
+            if not _SAFE_WIDTH_RE.fullmatch(width_raw):
+                return None
+            width_attr = f' width="{width_raw}"'
+        imgs_out.append(f'<img src="{uri}" alt="{alt_esc}"{width_attr} />')
+    if not imgs_out:
+        return None
+    stripped = _STRICT_IMG_TAG_RE.sub("", remainder).replace("&nbsp;", "").strip()
+    if stripped:
+        return None
+    return '<p align="center">' + "\n  &nbsp;\n  ".join(imgs_out) + "</p>"
 
 
 def _load_pose_packs(sprites_dir: Path, keys: tuple[str, ...]) -> dict[str, list[dict[str, str]]]:
@@ -598,7 +651,17 @@ def _render_markdown_with_math(md_text: str, lab_root: Path) -> tuple[str, list[
 
     work = re.sub(r"\$`([^`\n]+)`\$", _repl_inline_math, work)
 
-    md = MarkdownIt("commonmark", {"html": True, "typographer": False}).enable("table")
+    def _repl_center_fig(m: re.Match[str]) -> str:
+        safe_fig = _render_safe_centered_figure(m.group(1), lab_root)
+        if safe_fig is None:
+            return m.group(0)
+        key = f"PALLASMATHTOKEN{len(placeholders)}ENDTOKEN"
+        placeholders[key] = safe_fig
+        return f"\n\n{key}\n\n"
+
+    work = _CENTER_P_RE.sub(_repl_center_fig, work)
+
+    md = MarkdownIt("commonmark", {"html": False, "typographer": False}).enable("table")
     rendered = md.render(work)
 
     for key, val in placeholders.items():
@@ -607,7 +670,9 @@ def _render_markdown_with_math(md_text: str, lab_root: Path) -> tuple[str, list[
 
     def _repl_img(m: re.Match[str]) -> str:
         prefix, src, suffix = m.group(1), m.group(2), m.group(3)
-        if src.startswith(("../assets/", "../covers/", "assets/", "covers/")):
+        if src.startswith("data:image/"):
+            return m.group(0)
+        if src.startswith(_ALLOWED_IMG_PREFIXES):
             src = _inline_image_data_uri(src, lab_root)
         return f"{prefix}{src}{suffix}"
 
@@ -1949,7 +2014,7 @@ def build_volume(idx: int, lab_root: Path, all_packs: dict[str, list[dict[str, s
         uri = _inline_image_data_uri(cover_src, lab_root)
         cover_block = (
             '    <div class="cover-frame">\n'
-            f'      <img src="{uri}" alt="{html.escape(cover_alt or title)}">\n'
+            f'      <img src="{uri}" alt="{html.escape(cover_alt or title, quote=True)}">\n'
             "    </div>"
         )
     subtitle_block = f'    <p class="book-subtitle">{html.escape(subtitle)}</p>' if subtitle else ""
@@ -2003,12 +2068,19 @@ def main(argv: list[str] | None = None) -> int:
     all_packs = _load_pose_packs(args.sprites_dir, all_keys)
     results = [build_volume(i, args.lab_root, all_packs, args.out_dir) for i in range(len(VOLUME_SPECS))]
     total_kb = sum(r["kb"] for r in results)
+    failed = False
     for r in results:
         print(
             f"Vol {r['vol']} ({r['mode']:<10}): {Path(r['out']).name:<46} | {r['kb']:6.1f} KB | "
             f"TOC={r['toc_items']:2d} | math={r['math_tags']:3d} | sprites={len(r['sprites'])} | "
             f"leaked_tex={len(r['leaked_tex'])} | broken_imgs={len(r['broken_imgs'])}"
         )
+        if r["leaked_tex"] or r["broken_imgs"]:
+            failed = True
+            print(f"  ERROR Vol {r['vol']}: leaked_tex={r['leaked_tex']} broken_imgs={r['broken_imgs']}")
+    if failed:
+        print("\nBUILD FAILED: leaked TeX or broken image diagnostics detected.")
+        return 1
     print(f"\nBUILT 7/7 pocket books -> {args.out_dir} (total {total_kb/1024:.2f} MB)")
     return 0
 

@@ -84,15 +84,15 @@ Prefer reading offline like a pocket monograph? Every volume is also packaged as
 
 | Volume | Offline Pocket Book (Direct Download) | Highlights |
 | --- | --- | --- |
-| **Vol. 1** | [`Vol_01_Silicon_And_Thermal_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_01_Silicon_And_Thermal_Physics.html) | `205` offline MathML equations, 3-level RAM Gremlin thermal ladder, 3-Hat trio |
-| **Vol. 2** | [`Vol_02_Tactical_Sandboxes_And_Inversions.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_02_Tactical_Sandboxes_And_Inversions.html) | `46` equations, crisis inversions, `Pointer // Game` sandbox spotlights |
-| **Vol. 3** | [`Vol_03_11D_Cosmology_And_Info_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_03_11D_Cosmology_And_Info_Physics.html) | `160` equations, `3` embedded 11D comic plates, Hawking/cooling gauges |
-| **Vol. 4** | [`Vol_04_The_Friction_Paradox.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_04_The_Friction_Paradox.html) | `10` equations, Pine vs. Oak context economics, Sutton's Bitter Lesson |
-| **Vol. 5** | [`Vol_05_Grounded_AI_And_Self_Training.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_05_Grounded_AI_And_Self_Training.html) | Self-training tradeoffs, 6-Gen grounded collectives, `2×2` tone/spine grid |
-| **Vol. 6** | [`Vol_06_Lucky_Guesses_And_Spinoffs.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_06_Lucky_Guesses_And_Spinoffs.html) | `22` real-world convergences vs. studio takes & spin-off hooks |
-| **Vol. 7** | [`Vol_07_The_Review_Bus_Chronicles.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0-pocket-editions/Vol_07_The_Review_Bus_Chronicles.html) | Full `Null`, `MG-C`, `DAG-N`, `DAG-O`, `DAG-C` Review-Bus crew + `98 °C` Gremlin |
+| **Vol. 1** | [`Vol_01_Silicon_And_Thermal_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_01_Silicon_And_Thermal_Physics.html) | `205` offline MathML equations, 3-level RAM Gremlin thermal ladder, 3-Hat trio |
+| **Vol. 2** | [`Vol_02_Tactical_Sandboxes_And_Inversions.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_02_Tactical_Sandboxes_And_Inversions.html) | `46` equations, crisis inversions, `Pointer // Game` sandbox spotlights |
+| **Vol. 3** | [`Vol_03_11D_Cosmology_And_Info_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_03_11D_Cosmology_And_Info_Physics.html) | `160` equations, `3` embedded 11D comic plates, Hawking/cooling gauges |
+| **Vol. 4** | [`Vol_04_The_Friction_Paradox.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_04_The_Friction_Paradox.html) | `10` equations, Pine vs. Oak context economics, Sutton's Bitter Lesson |
+| **Vol. 5** | [`Vol_05_Grounded_AI_And_Self_Training.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_05_Grounded_AI_And_Self_Training.html) | Self-training tradeoffs, 6-Gen grounded collectives, `2×2` tone/spine grid |
+| **Vol. 6** | [`Vol_06_Lucky_Guesses_And_Spinoffs.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_06_Lucky_Guesses_And_Spinoffs.html) | `22` real-world convergences vs. studio takes & spin-off hooks |
+| **Vol. 7** | [`Vol_07_The_Review_Bus_Chronicles.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_07_The_Review_Bus_Chronicles.html) | Full `Null`, `MG-C`, `DAG-N`, `DAG-O`, `DAG-C` Review-Bus crew + `98 °C` Gremlin |
 
-Browse the full release archive at [**`v1.0-pocket-editions`**](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/tag/v1.0-pocket-editions), or rebuild all `7` books locally from Markdown source:
+Browse the full release archive at [**`v1.0.1-pocket-editions`**](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/tag/v1.0.1-pocket-editions), or rebuild all `7` books locally from Markdown source:
 
 ```bash
 pip install markdown-it-py
