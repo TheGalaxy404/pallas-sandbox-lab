@@ -2,9 +2,9 @@
 
 [![Lab Linter CI](https://github.com/TheGalaxy404/pallas-sandbox-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/TheGalaxy404/pallas-sandbox-lab/actions/workflows/ci.yml)
 [![License: CC BY 4.0](docs/badges/license-cc-by-4.svg)](LICENSE)
-[![Scope: TRL 1-2 Sandbox](docs/badges/trl-conceptual.svg)](#future-season-arcs-6-deep-dive-volumes--1-special-bonus)
+[![Scope: TRL 1-2 Sandbox](docs/badges/trl-conceptual.svg)](#future-season-arcs-7-deep-dive-volumes--2-special-bonus)
 
-**Six deep-dive conceptual volumes previewing future *Programming Pallas Cat* seasons—plus a Special Bonus "Director's Commentary" volume** chronicling the real multi-agent review bus (`MG-C`, `DAG-N`, `DAG-O`, `DAG-C`, and `PIP`) behind `constellation-eval`.
+**Seven deep-dive conceptual volumes previewing future *Programming Pallas Cat* seasons—plus two Special Bonus "Director's Commentary" volumes** chronicling the real multi-agent review bus (`MG-C`, `DAG-N`, `DAG-O`, `DAG-C`, and `PIP`) behind `constellation-eval` from `v0.1` through `v1.3.3`.
 
 > **Epistemic & TRL Boundary:** Every volume in this repository is a **conceptual architecture or speculative `/sandbox` & `/theory` thought experiment (`TRL 1–2`)**, kept strictly separate from the empirical, code-verified benchmarks in [**`constellation-eval`**](https://github.com/TheGalaxy404/constellation-eval). All personal, biographical, workplace, and cognitive material has been excluded and verified by automated CI ([`scripts/lint_lab.py`](scripts/lint_lab.py)).
 >
@@ -12,7 +12,7 @@
 
 ---
 
-## Future Season Arcs (6 Deep-Dive Volumes + 1 Special Bonus)
+## Future Season Arcs (7 Deep-Dive Volumes + 2 Special Bonus)
 
 Each dense volume is sized as its own standalone future comic season:
 
@@ -66,12 +66,28 @@ Each dense volume is sized as its own standalone future comic season:
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2">
+    <td align="center" width="50%">
       <a href="volumes/07_the_review_bus_chronicles.md">
         <img src="covers/07_Cover_The_Review_Bus_Chronicles.jpg" alt="Lab Volume 7 Special Bonus: The Review-Bus Chronicles" width="320" /><br />
         <b>Special Bonus • Lab Vol. 7: The Review-Bus Chronicles</b>
       </a><br />
       <sub>Behind-the-scenes "Director's Commentary" on the 5-monitor desk (<code>MG-C</code>, <code>DAG-N</code>, <code>DAG-O</code>, <code>DAG-C</code>, <code>PIP</code>), 6 Bus Rules, and real dispatches <code>[#001]–[#037]</code> behind <code>constellation-eval</code> (~12 KB).</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="volumes/08_elastic_memory_graphs_and_agentic_security.md">
+        <img src="covers/08_Cover_Elastic_Memory_Graphs_And_Agentic_Security.jpg" alt="Lab Volume 8: Elastic Memory Graphs, Pointer Routing and Agentic Security" width="320" /><br />
+        <b>Lab Vol. 8: Elastic Graphs &amp; Agentic Security</b>
+      </a><br />
+      <sub>Elastic-tethered domain graphs, <code>0-KV</code> two-ring collars, reproducible <code>&lt;3 ms</code> stdlib pointer routing &amp; <code>O(1)</code> vented rings, scaffolding-shedding escalators, and six-point air-gap defenses against non-jailbroken skill-bridge worms (~21 KB).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="volumes/09_review_bus_chronicles_season_2.md">
+        <img src="covers/09_Cover_Review_Bus_Chronicles_Season_2.jpg" alt="Lab Volume 9 Special Bonus: The Review-Bus Chronicles Season 2" width="320" /><br />
+        <b>Special Bonus • Lab Vol. 9: The Review-Bus Chronicles (Season 2)</b>
+      </a><br />
+      <sub>Dispatches <code>[#038]–[#058]</code>: the <code>~22pp</code> regex ceiling, 6-vendor overnight <code>16 GB</code> GPU showdown, <code>Phi-4</code> escaping greedy loops, 4-pass static-audit boss rush, stray-bot eviction, and sealing <code>Constellation v1.3.3</code> (~15 KB).</sub>
     </td>
   </tr>
 </table>
@@ -80,19 +96,21 @@ Each dense volume is sized as its own standalone future comic season:
 
 ## Offline Pocket Editions (Standalone Downloadable HTML Books)
 
-Prefer reading offline like a pocket monograph? Every volume is also packaged as a **single, 100%-offline `.html` file**—zero internet connection, zero CDN calls, embedded cover art & 11D plates, native HTML5 MathML rendering for all `425` equations, **Dark (`11D Bulk Terminal`) / Light (`Field Monograph`)** theme toggle, slide-out table of contents (`T`), `A-`/`A+` typography scaling, print-to-PDF styling, interactive **OOM Gremlin** thermal gauges, and context-matched cast cameos (`Null // Build`, `Void // Audit`, `Pointer // Game` within `±1` in Vols. 1–6; `Null`, `MG-C`, `DAG-N`, `DAG-O`, `DAG-C` in Vol. 7):
+Prefer reading offline like a pocket monograph? Every volume is also packaged as a **single, 100%-offline `.html` file**—zero internet connection, zero CDN calls, embedded cover art & 11D plates, native HTML5 MathML rendering for all equations, **Dark (`11D Bulk Terminal`) / Light (`Field Monograph`)** theme toggle, slide-out table of contents (`T`), `A-`/`A+` typography scaling, print-to-PDF styling, interactive **OOM Gremlin** thermal gauges, and context-matched cast cameos (`Null // Build`, `Void // Audit`, `Pointer // Game` within `±1` in Vols. 1–6 & 8; `Null`, `MG-C`, `DAG-N`, `DAG-O`, `DAG-C` in Vols. 7 & 9):
 
 | Volume | Offline Pocket Book (Direct Download) | Highlights |
 | --- | --- | --- |
-| **Vol. 1** | [`Vol_01_Silicon_And_Thermal_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_01_Silicon_And_Thermal_Physics.html) | `205` offline MathML equations, 3-level RAM Gremlin thermal ladder, 3-Hat trio |
-| **Vol. 2** | [`Vol_02_Tactical_Sandboxes_And_Inversions.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_02_Tactical_Sandboxes_And_Inversions.html) | `46` equations, crisis inversions, `Pointer // Game` sandbox spotlights |
-| **Vol. 3** | [`Vol_03_11D_Cosmology_And_Info_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_03_11D_Cosmology_And_Info_Physics.html) | `160` equations, `3` embedded 11D comic plates, Hawking/cooling gauges |
-| **Vol. 4** | [`Vol_04_The_Friction_Paradox.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_04_The_Friction_Paradox.html) | `10` equations, Pine vs. Oak context economics, Sutton's Bitter Lesson |
-| **Vol. 5** | [`Vol_05_Grounded_AI_And_Self_Training.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_05_Grounded_AI_And_Self_Training.html) | Self-training tradeoffs, 6-Gen grounded collectives, `2×2` tone/spine grid |
-| **Vol. 6** | [`Vol_06_Lucky_Guesses_And_Spinoffs.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_06_Lucky_Guesses_And_Spinoffs.html) | `22` real-world convergences vs. studio takes & spin-off hooks |
-| **Vol. 7** | [`Vol_07_The_Review_Bus_Chronicles.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.0.1-pocket-editions/Vol_07_The_Review_Bus_Chronicles.html) | Full `Null`, `MG-C`, `DAG-N`, `DAG-O`, `DAG-C` Review-Bus crew + `98 °C` Gremlin |
+| **Vol. 1** | [`Vol_01_Silicon_And_Thermal_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_01_Silicon_And_Thermal_Physics.html) | `205` offline MathML equations, 3-level RAM Gremlin thermal ladder, 3-Hat trio |
+| **Vol. 2** | [`Vol_02_Tactical_Sandboxes_And_Inversions.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_02_Tactical_Sandboxes_And_Inversions.html) | `46` equations, crisis inversions, `Pointer // Game` sandbox spotlights |
+| **Vol. 3** | [`Vol_03_11D_Cosmology_And_Info_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_03_11D_Cosmology_And_Info_Physics.html) | `160` equations, `3` embedded 11D comic plates, retouched Void headband cover |
+| **Vol. 4** | [`Vol_04_The_Friction_Paradox.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_04_The_Friction_Paradox.html) | `10` equations, Pine vs. Oak context economics, Sutton's Bitter Lesson |
+| **Vol. 5** | [`Vol_05_Grounded_AI_And_Self_Training.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_05_Grounded_AI_And_Self_Training.html) | Self-training tradeoffs, 6-Gen grounded collectives, `2×2` tone/spine grid |
+| **Vol. 6** | [`Vol_06_Lucky_Guesses_And_Spinoffs.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_06_Lucky_Guesses_And_Spinoffs.html) | `22` real-world convergences vs. studio takes & spin-off hooks |
+| **Vol. 7** | [`Vol_07_The_Review_Bus_Chronicles.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_07_The_Review_Bus_Chronicles.html) | Full `Null`, `MG-C`, `DAG-N`, `DAG-O`, `DAG-C` Review-Bus crew + `98 °C` Gremlin |
+| **Vol. 8** | [`Vol_08_Elastic_Memory_Graphs_And_Agentic_Security.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_08_Elastic_Memory_Graphs_And_Agentic_Security.html) | Elastic domain tethers, reproducible `<3 ms` stdlib pointer router, 6-point air-gap |
+| **Vol. 9** | [`Vol_09_Review_Bus_Chronicles_Season_2.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_09_Review_Bus_Chronicles_Season_2.html) | Season 2 `[#038]–[#058]`, 6-vendor GPU showdown, static-audit boss rush, `v1.3.3` |
 
-Browse the full release archive at [**`v1.0.1-pocket-editions`**](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/tag/v1.0.1-pocket-editions), or rebuild all `7` books locally from Markdown source:
+Browse the full release archive at [**`v1.1.0-pocket-editions`**](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/tag/v1.1.0-pocket-editions), or rebuild all `9` books locally from Markdown source:
 
 ```bash
 pip install markdown-it-py

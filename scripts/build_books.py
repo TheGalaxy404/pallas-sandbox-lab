@@ -1,6 +1,6 @@
-"""Build 7 standalone, 100%-offline illustrated HTML pocket books from pallas-sandbox-lab volumes.
+"""Build 9 standalone, 100%-offline illustrated HTML pocket books from pallas-sandbox-lab volumes.
 
-Single source of truth: reads directly from volumes/01..07.md, embeds cover & 11D plate JPEGs
+Single source of truth: reads directly from volumes/01..09.md, embeds cover & 11D plate JPEGs
 plus canonical transparent PNG poses of Null, Void, and Pointer as base64 data URIs, compiles
 all 81 LaTeX commands into native HTML5 MathML Core (zero CDN dependencies), and adds:
   - Light ("Field Monograph") vs Dark ("11D Bulk Terminal") mode toggle (persisted)
@@ -87,7 +87,7 @@ VOLUME_SPECS: tuple[tuple[str, str, str, str, dict[str, list[str]]], ...] = (
             ],
             "void": [
                 "Did you include the / c^2 inside that cube root?",
-                "TRL 1 speculative warning: red AUDIT cap stays ON.",
+                "TRL 1 speculative warning: red ninja headband stays ON.",
             ],
             "pointer": [
                 "Fractal alert! Count how many times that word sneaks in!",
@@ -188,6 +188,59 @@ VOLUME_SPECS: tuple[tuple[str, str, str, str, dict[str, list[str]]], ...] = (
             ],
         },
     ),
+    (
+        "08",
+        "08_elastic_memory_graphs_and_agentic_security.md",
+        "Vol_08_Elastic_Memory_Graphs_And_Agentic_Security.html",
+        "Elastic Memory Graphs, Pointer Routing & Agentic Security",
+        {
+            "null": [
+                "Vent the raw scratchpad in O(1). Keep only the verified receipt.",
+                "Lock SKILL.md read-only before running an unattended loop.",
+            ],
+            "void": [
+                "0-KV air-gap ring checked. Port 11434 stays shut.",
+                "Score edge utility at the Return Register -- never on polite echoes.",
+            ],
+            "pointer": [
+                "1-hop pointer chase grabbed the Annex exception in 2.6 ms!",
+                "Watch the slack tether drag the coupled domain across zero shared keywords!",
+            ],
+        },
+    ),
+    (
+        "09",
+        "09_review_bus_chronicles_season_2.md",
+        "Vol_09_Review_Bus_Chronicles_Season_2.html",
+        "The Review-Bus Chronicles: Season 2 (Special Bonus)",
+        {
+            "null": [
+                "Six local models, one 16 GB card, zero driver crashes, one coffee.",
+                "Keep the raw logs frozen -- let the derived views tell the whole truth.",
+                "Compile advice from receipts, never from vibes.",
+            ],
+            "mg_c": [
+                "Seal v1.3.3 first so Season 2 closes on the full 6/6 Core 0 matrix.",
+                "Wait -- mechanical state diff saves re-running 360 sealed samples!",
+                "Nice release. Now go check your payslip before tomorrow.",
+            ],
+            "dag_n": [
+                "Phi-4 escaped T=0.0 loops: 34/36 on Core 5 and 144/144 fenced JSON on Core 0!",
+                "Wired all 10 CLI toggle routes and framed all 6 shards with SHA-256!",
+                "Squashed the stray bot commit off main -- byte-identical tree restored.",
+            ],
+            "dag_o": [
+                "Cold read-only pass complete: caught M1 unit bypass and M2 vendor aliases.",
+                "Unframed shard hashing fails silently -- length-prefix every file.",
+                "Sender: headers locked on BUILDER_to_AUDITORS and AUDITORS_to_BUILDER.",
+            ],
+            "dag_c": [
+                "Caught three PHY-08 false passes in our own favor -- downgrading to 35/36.",
+                "Stop grading Shakespeare with grep. Give them a VERDICT_JSON block.",
+                "20/20 binary .eval SHA-256s verified on disk. UNCONDITIONAL GO for v1.3.3.",
+            ],
+        },
+    ),
 )
 
 VOLUME_CAST_MODE: dict[str, str] = {
@@ -198,6 +251,8 @@ VOLUME_CAST_MODE: dict[str, str] = {
     "05": "lab_trio",
     "06": "lab_trio",
     "07": "review_bus",
+    "08": "lab_trio",
+    "09": "review_bus",
 }
 
 VOLUME_HEAT_QUOTA: dict[str, int] = {
@@ -208,6 +263,8 @@ VOLUME_HEAT_QUOTA: dict[str, int] = {
     "05": 1,
     "06": 1,
     "07": 1,
+    "08": 2,
+    "09": 2,
 }
 
 # ---------------------------------------------------------------------------
@@ -242,6 +299,8 @@ _TEX_SYMBOLS: dict[str, tuple[str, str]] = {
     "hbar": ("mi", "\u210f"),
     "ell": ("mi", "\u2113"),
     "infty": ("mi", "\u221e"),
+    "varnothing": ("mi", "\u2205"),
+    "in": ("mo", "\u2208"),
     "AA": ("mtext", "\u00c5"),
     "odot": ("mo", "\u2299"),
     "approx": ("mo", "\u2248"),
@@ -393,7 +452,7 @@ class _TexParser:
                     return f"<{tag}>{html.escape(val)}</{tag}>"
                 return f"<mo>{html.escape(esc)}</mo>"
 
-            if cmd in ("left", "right", "big", "Big", "bigg", "Bigg"):
+            if cmd in ("left", "right", "big", "Big", "bigg", "Bigg", "bigl", "bigr", "Bigl", "Bigr"):
                 self._skip_ws()
                 if self.pos < self.n:
                     if self.src[self.pos] == ".":
@@ -1252,7 +1311,7 @@ __TOC_ITEMS__
 
 <main class="book-shell">
   <section class="title-page">
-    <p class="eyebrow">Pallas Sandbox Lab &middot; Pocket Edition &middot; Volume __VOL_NUM__ of 07</p>
+    <p class="eyebrow">Pallas Sandbox Lab &middot; Pocket Edition &middot; Volume __VOL_NUM__ of __VOL_TOTAL__</p>
     <h1 class="book-title">__BOOK_TITLE__</h1>
 __SUBTITLE_BLOCK__
 __COVER_BLOCK__
@@ -1971,7 +2030,7 @@ def _build_shelf_nav(idx: int) -> str:
 
     parts.append(
         '    <a class="shelf-link home" href="https://github.com/TheGalaxy404/pallas-sandbox-lab" '
-        'target="_blank" rel="noopener">All 7 Volumes (GitHub)</a>'
+        f'target="_blank" rel="noopener">All {len(VOLUME_SPECS)} Volumes (GitHub)</a>'
     )
 
     if idx + 1 < len(VOLUME_SPECS):
@@ -2025,6 +2084,7 @@ def build_volume(idx: int, lab_root: Path, all_packs: dict[str, list[dict[str, s
     page = (
         _BOOK_TEMPLATE.replace("__HTML_TITLE__", html.escape(f"Vol. {vol_num}: {short_title} -- Pallas Sandbox Lab"))
         .replace("__VOL_NUM__", vol_num)
+        .replace("__VOL_TOTAL__", f"{len(VOLUME_SPECS):02d}")
         .replace("__BOOK_TITLE__", html.escape(title))
         .replace("__SUBTITLE_BLOCK__", subtitle_block)
         .replace("__COVER_BLOCK__", cover_block)
@@ -2059,7 +2119,7 @@ def build_volume(idx: int, lab_root: Path, all_packs: dict[str, list[dict[str, s
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Compile 7 standalone offline HTML pocket books for pallas-sandbox-lab.")
+    parser = argparse.ArgumentParser(description="Compile standalone offline HTML pocket books for pallas-sandbox-lab.")
     parser.add_argument("--lab-root", type=Path, default=DEFAULT_LAB_ROOT)
     parser.add_argument("--sprites-dir", type=Path, default=DEFAULT_SPRITES_DIR)
     parser.add_argument("--out-dir", type=Path, default=DEFAULT_OUT_DIR)
@@ -2082,7 +2142,7 @@ def main(argv: list[str] | None = None) -> int:
     if failed:
         print("\nBUILD FAILED: leaked TeX or broken image diagnostics detected.")
         return 1
-    print(f"\nBUILT 7/7 pocket books -> {args.out_dir} (total {total_kb/1024:.2f} MB)")
+    print(f"\nBUILT {len(VOLUME_SPECS)}/{len(VOLUME_SPECS)} pocket books -> {args.out_dir} (total {total_kb/1024:.2f} MB)")
     return 0
 
 

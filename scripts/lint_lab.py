@@ -20,6 +20,8 @@ REQUIRED_VOLUMES = (
     "volumes/05_grounded_ai_architectures_and_self_training.md",
     "volumes/06_lucky_guesses_and_spinoffs.md",
     "volumes/07_the_review_bus_chronicles.md",
+    "volumes/08_elastic_memory_graphs_and_agentic_security.md",
+    "volumes/09_review_bus_chronicles_season_2.md",
 )
 REQUIRED_COVERS = (
     "covers/01_Cover_Silicon_And_Thermal_Physics.jpg",
@@ -29,6 +31,8 @@ REQUIRED_COVERS = (
     "covers/05_Cover_Grounded_AI_And_Self_Training.jpg",
     "covers/06_Cover_Lucky_Guesses_And_Spinoffs.jpg",
     "covers/07_Cover_The_Review_Bus_Chronicles.jpg",
+    "covers/08_Cover_Elastic_Memory_Graphs_And_Agentic_Security.jpg",
+    "covers/09_Cover_Review_Bus_Chronicles_Season_2.jpg",
 )
 REQUIRED_ASSETS = (
     "assets/11d_concentric_flow.jpg",
@@ -105,6 +109,7 @@ def main() -> int:
         for label, pat in FORBIDDEN_PATTERNS:
             if label == "internal_node_acronyms" and rel in {
                 "volumes/07_the_review_bus_chronicles.md",
+                "volumes/09_review_bus_chronicles_season_2.md",
                 "README.md",
                 "scripts/build_books.py",
             }:
@@ -131,7 +136,7 @@ def main() -> int:
             print(f" - {e}")
         return 1
 
-    print("LAB LINT PASSED: 7/7 sanitized volumes, 7/7 covers, 3/3 11D assets, 8/8 sprites, 0 PII/workplace/cognitive/Module-4/archive hits.")
+    print("LAB LINT PASSED: 9/9 sanitized volumes, 9/9 covers, 3/3 11D assets, 8/8 sprites, 0 PII/workplace/cognitive/Module-4/archive hits.")
     return 0
 
 
