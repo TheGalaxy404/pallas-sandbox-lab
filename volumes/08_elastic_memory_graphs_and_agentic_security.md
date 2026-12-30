@@ -1,6 +1,6 @@
 # Lab Volume 8: Elastic Memory Graphs, Pointer Routing & Agentic Security
 
-> **Epistemic & TRL Notice:** Software control-plane architecture and threat-modeling monograph (`TRL 2–6` hybrid: conceptual elastic-graph memory dynamics paired with reproducible, open-source pointer-routing and vented-scratchpad primitives verified in [**`constellation-eval`**](https://github.com/TheGalaxy404/constellation-eval)). Written strictly as general multi-agent systems engineering and defensive security analysis—zero personal, biographical, workplace, or cognitive material.
+> **Epistemic & TRL Notice:** Software control-plane architecture and threat-modeling monograph (`TRL 2–6` hybrid: conceptual elastic-graph memory dynamics paired with reproducible, open-source pointer-routing and vented-scratchpad primitives verified in [**`constellation-eval`**](https://github.com/TheGalaxy404/constellation-eval)). Framed strictly as general multi-agent systems engineering and defensive security analysis.
 
 <p align="center">
   <img src="../covers/08_Cover_Elastic_Memory_Graphs_And_Agentic_Security.jpg" alt="Lab Volume 8 Pallas Cat Cover: Elastic Memory Graphs, Pointer Routing and Agentic Security" width="420" />

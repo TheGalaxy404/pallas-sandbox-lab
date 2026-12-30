@@ -222,7 +222,7 @@ VOLUME_SPECS: tuple[tuple[str, str, str, str, dict[str, list[str]]], ...] = (
             "mg_c": [
                 "Seal v1.3.3 first so Season 2 closes on the full 6/6 Core 0 matrix.",
                 "Wait -- mechanical state diff saves re-running 360 sealed samples!",
-                "Nice release. Now go check your payslip before tomorrow.",
+                "Clean release. Now let the 6800 XT cool down and get some sleep.",
             ],
             "dag_n": [
                 "Phi-4 escaped T=0.0 loops: 34/36 on Core 5 and 144/144 fenced JSON on Core 0!",

@@ -1,6 +1,6 @@
 # Lab Volume 10: Macroeconomic Liquidity Physics & Thermodynamic Compute Accounting
 
-> **Epistemic & TRL Notice:** Conceptual macroeconomic systems-modeling monograph (`TRL 1–2` stylized mathematical framework). Every firm archetype and numerical simulation below uses **explicitly stylized parameters** (*Integrated Hyperscaler*, *Speculative Cloud*, *Leveraged Neocloud*, *Physical Foundry/Grid Sink*) to illustrate conservation laws and balance-sheet dynamics—not forensic audits of non-public contracts or investment advice. Zero personal, biographical, workplace, or cognitive material.
+> **Epistemic & TRL Notice:** Conceptual macroeconomic systems-modeling monograph (`TRL 1–2` stylized mathematical framework). Every firm archetype and numerical simulation below uses **explicitly stylized parameters** (*Integrated Hyperscaler*, *Speculative Cloud*, *Leveraged Neocloud*, *Physical Foundry/Grid Sink*) to illustrate conservation laws and balance-sheet dynamics—not forensic audits of non-public contracts or investment advice.
 
 <p align="center">
   <img src="../covers/10_Cover_Macroeconomic_Liquidity_Physics.jpg" alt="Lab Volume 10 Pallas Cat Cover: Macroeconomic Liquidity Physics" width="420" />
