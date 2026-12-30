@@ -1,6 +1,6 @@
-"""Build 9 standalone, 100%-offline illustrated HTML pocket books from pallas-sandbox-lab volumes.
+"""Build 11 standalone, 100%-offline illustrated HTML pocket books from pallas-sandbox-lab volumes.
 
-Single source of truth: reads directly from volumes/01..09.md, embeds cover & 11D plate JPEGs
+Single source of truth: reads directly from volumes/01..11.md, embeds cover & 11D plate JPEGs
 plus canonical transparent PNG poses of Null, Void, and Pointer as base64 data URIs, compiles
 all 81 LaTeX commands into native HTML5 MathML Core (zero CDN dependencies), and adds:
   - Light ("Field Monograph") vs Dark ("11D Bulk Terminal") mode toggle (persisted)
@@ -241,6 +241,46 @@ VOLUME_SPECS: tuple[tuple[str, str, str, str, dict[str, list[str]]], ...] = (
             ],
         },
     ),
+    (
+        "10",
+        "10_macroeconomic_liquidity_physics.md",
+        "Vol_10_Macroeconomic_Liquidity_Physics.html",
+        "Macroeconomic Liquidity Physics & Thermodynamic Compute Accounting",
+        {
+            "null": [
+                "Paper loops look infinite until the foundry and power grid invoice arrives.",
+                "Keep your CapEx inside real OCF and your coffee inside the mug.",
+            ],
+            "void": [
+                "Column sum < 1 means irreversible physical leakage. Check rho_i.",
+                "30-day cancellable revenue vs. 15-year take-or-pay power. Flagged.",
+            ],
+            "pointer": [
+                "Wait -- prefix-cache arbitrage and Leontief matrices obey the same flow law!",
+                "Look at that BYO-VRAM curve bending the API hike right in half!",
+            ],
+        },
+    ),
+    (
+        "11",
+        "11_the_anti_survivorship_ledger.md",
+        "Vol_11_The_Anti_Survivorship_Ledger.html",
+        "The Anti-Survivorship Ledger: Dead Ends, 4D ECSK & 2026-2035 Watchlist",
+        {
+            "null": [
+                "Publish your dead ends next to your hits -- that is how trust compounds.",
+                "Camera-Only Observer Mode keeps Newtonian hands off quantum fields.",
+            ],
+            "void": [
+                "R=1 peaks at 5D, R=2 peaks at 24D. Stamping UNIT FALLACY: RETIRED.",
+                "Occam priority goes to 4D ECSK until extra bulk dimensions pay rent.",
+            ],
+            "pointer": [
+                "An 8.9 cm grapefruit black hole hiding in the outer solar system?!",
+                "Watch Rubin LSST and LISA put real telescope gates on our wild theories!",
+            ],
+        },
+    ),
 )
 
 VOLUME_CAST_MODE: dict[str, str] = {
@@ -253,6 +293,8 @@ VOLUME_CAST_MODE: dict[str, str] = {
     "07": "review_bus",
     "08": "lab_trio",
     "09": "review_bus",
+    "10": "lab_trio",
+    "11": "lab_trio",
 }
 
 VOLUME_HEAT_QUOTA: dict[str, int] = {
@@ -265,6 +307,8 @@ VOLUME_HEAT_QUOTA: dict[str, int] = {
     "07": 1,
     "08": 2,
     "09": 2,
+    "10": 1,
+    "11": 1,
 }
 
 # ---------------------------------------------------------------------------
@@ -275,6 +319,7 @@ _TEX_SYMBOLS: dict[str, tuple[str, str]] = {
     "alpha": ("mi", "\u03b1"),
     "beta": ("mi", "\u03b2"),
     "gamma": ("mi", "\u03b3"),
+    "Gamma": ("mi", "\u0393"),
     "delta": ("mi", "\u03b4"),
     "Delta": ("mi", "\u0394"),
     "epsilon": ("mi", "\u03b5"),

@@ -2,9 +2,9 @@
 
 [![Lab Linter CI](https://github.com/TheGalaxy404/pallas-sandbox-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/TheGalaxy404/pallas-sandbox-lab/actions/workflows/ci.yml)
 [![License: CC BY 4.0](docs/badges/license-cc-by-4.svg)](LICENSE)
-[![Scope: TRL 1-2 Sandbox](docs/badges/trl-conceptual.svg)](#future-season-arcs-7-deep-dive-volumes--2-special-bonus)
+[![Scope: TRL 1-2 Sandbox](docs/badges/trl-conceptual.svg)](#future-season-arcs-9-deep-dive-volumes--2-special-bonus)
 
-**Seven deep-dive conceptual volumes previewing future *Programming Pallas Cat* seasons—plus two Special Bonus "Director's Commentary" volumes** chronicling the real multi-agent review bus (`MG-C`, `DAG-N`, `DAG-O`, `DAG-C`, and `PIP`) behind `constellation-eval` from `v0.1` through `v1.3.3`.
+**Nine deep-dive conceptual volumes previewing future *Programming Pallas Cat* seasons—plus two Special Bonus "Director's Commentary" volumes** chronicling the real multi-agent review bus (`MG-C`, `DAG-N`, `DAG-O`, `DAG-C`, and `PIP`) behind `constellation-eval` from `v0.1` through `v1.3.3`.
 
 > **Epistemic & TRL Boundary:** Every volume in this repository is a **conceptual architecture or speculative `/sandbox` & `/theory` thought experiment (`TRL 1–2`)**, kept strictly separate from the empirical, code-verified benchmarks in [**`constellation-eval`**](https://github.com/TheGalaxy404/constellation-eval). All personal, biographical, workplace, and cognitive material has been excluded and verified by automated CI ([`scripts/lint_lab.py`](scripts/lint_lab.py)).
 >
@@ -12,7 +12,7 @@
 
 ---
 
-## Future Season Arcs (7 Deep-Dive Volumes + 2 Special Bonus)
+## Future Season Arcs (9 Deep-Dive Volumes + 2 Special Bonus)
 
 Each dense volume is sized as its own standalone future comic season:
 
@@ -82,12 +82,28 @@ Each dense volume is sized as its own standalone future comic season:
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2">
+    <td align="center" width="50%">
       <a href="volumes/09_review_bus_chronicles_season_2.md">
         <img src="covers/09_Cover_Review_Bus_Chronicles_Season_2.jpg" alt="Lab Volume 9 Special Bonus: The Review-Bus Chronicles Season 2" width="320" /><br />
         <b>Special Bonus • Lab Vol. 9: The Review-Bus Chronicles (Season 2)</b>
       </a><br />
       <sub>Dispatches <code>[#038]–[#058]</code>: the <code>~22pp</code> regex ceiling, 6-vendor overnight <code>16 GB</code> GPU showdown, <code>Phi-4</code> escaping greedy loops, 4-pass static-audit boss rush, stray-bot eviction, and sealing <code>Constellation v1.3.3</code> (~15 KB).</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="volumes/10_macroeconomic_liquidity_physics.md">
+        <img src="covers/10_Cover_Macroeconomic_Liquidity_Physics.jpg" alt="Lab Volume 10: Macroeconomic Liquidity Physics" width="320" /><br />
+        <b>Lab Vol. 10: Macroeconomic Liquidity Physics</b>
+      </a><br />
+      <sub>Compartmental cash-conservation ODEs, Leontief physical sink leakage, Minsky regimes, <code>30d</code> vs. <code>15yr</code> duration mismatch, reproducible stylized liquidity simulator, and thermodynamic <code>TWh + Exaflops</code> accounting (~11 KB).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="volumes/11_the_anti_survivorship_ledger.md">
+        <img src="covers/11_Cover_The_Anti_Survivorship_Ledger.jpg" alt="Lab Volume 11: The Anti-Survivorship Ledger" width="320" /><br />
+        <b>Lab Vol. 11: The Anti-Survivorship Ledger</b>
+      </a><br />
+      <sub>3-class provenance rubric, retired dead ends (the unit-dependent <code>5D → 24D</code> hypersphere-volume fallacy, Ritonavir seed-crystal correction, <i>Camera-Only Observer Mode</i>), <code>4D ECSK</code> vs. <code>11D</code> Occam audit, Forward statites, and <code>2026–2035</code> observatory gates (~10 KB).</sub>
     </td>
   </tr>
 </table>
@@ -96,7 +112,7 @@ Each dense volume is sized as its own standalone future comic season:
 
 ## Offline Pocket Editions (Standalone Downloadable HTML Books)
 
-Prefer reading offline like a pocket monograph? Every volume is also packaged as a **single, 100%-offline `.html` file**—zero internet connection, zero CDN calls, embedded cover art & 11D plates, native HTML5 MathML rendering for all equations, **Dark (`11D Bulk Terminal`) / Light (`Field Monograph`)** theme toggle, slide-out table of contents (`T`), `A-`/`A+` typography scaling, print-to-PDF styling, interactive **OOM Gremlin** thermal gauges, and context-matched cast cameos (`Null // Build`, `Void // Audit`, `Pointer // Game` within `±1` in Vols. 1–6 & 8; `Null`, `MG-C`, `DAG-N`, `DAG-O`, `DAG-C` in Vols. 7 & 9):
+Prefer reading offline like a pocket monograph? Every volume is also packaged as a **single, 100%-offline `.html` file**—zero internet connection, zero CDN calls, embedded cover art & 11D plates, native HTML5 MathML rendering for all equations, **Dark (`11D Bulk Terminal`) / Light (`Field Monograph`)** theme toggle, slide-out table of contents (`T`), `A-`/`A+` typography scaling, print-to-PDF styling, interactive **OOM Gremlin** thermal gauges, and context-matched cast cameos (`Null // Build`, `Void // Audit`, `Pointer // Game` within `±1` in Vols. 1–6, 8, & 10–11; `Null`, `MG-C`, `DAG-N`, `DAG-O`, `DAG-C` in Vols. 7 & 9):
 
 | Volume | Offline Pocket Book (Direct Download) | Highlights |
 | --- | --- | --- |
@@ -109,8 +125,10 @@ Prefer reading offline like a pocket monograph? Every volume is also packaged as
 | **Vol. 7** | [`Vol_07_The_Review_Bus_Chronicles.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_07_The_Review_Bus_Chronicles.html) | Full `Null`, `MG-C`, `DAG-N`, `DAG-O`, `DAG-C` Review-Bus crew + `98 °C` Gremlin |
 | **Vol. 8** | [`Vol_08_Elastic_Memory_Graphs_And_Agentic_Security.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_08_Elastic_Memory_Graphs_And_Agentic_Security.html) | Elastic domain tethers, reproducible `<3 ms` stdlib pointer router, 6-point air-gap |
 | **Vol. 9** | [`Vol_09_Review_Bus_Chronicles_Season_2.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_09_Review_Bus_Chronicles_Season_2.html) | Season 2 `[#038]–[#058]`, 6-vendor GPU showdown, static-audit boss rush, `v1.3.3` |
+| **Vol. 10** | [`Vol_10_Macroeconomic_Liquidity_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_10_Macroeconomic_Liquidity_Physics.html) | Leaky cash-conservation ODE, Minsky regimes, stylized simulator, `TWh + Exaflops` |
+| **Vol. 11** | [`Vol_11_The_Anti_Survivorship_Ledger.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/download/v1.1.0-pocket-editions/Vol_11_The_Anti_Survivorship_Ledger.html) | Retired dead ends (`5D → 24D`), `4D ECSK` Occam audit, `2026–2035` observatory gates |
 
-Browse the full release archive at [**`v1.1.0-pocket-editions`**](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/tag/v1.1.0-pocket-editions), or rebuild all `9` books locally from Markdown source:
+Browse the full release archive at [**`v1.1.0-pocket-editions`**](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/tag/v1.1.0-pocket-editions), or rebuild all `11` books locally from Markdown source:
 
 ```bash
 pip install markdown-it-py

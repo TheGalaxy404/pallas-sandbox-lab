@@ -22,6 +22,8 @@ REQUIRED_VOLUMES = (
     "volumes/07_the_review_bus_chronicles.md",
     "volumes/08_elastic_memory_graphs_and_agentic_security.md",
     "volumes/09_review_bus_chronicles_season_2.md",
+    "volumes/10_macroeconomic_liquidity_physics.md",
+    "volumes/11_the_anti_survivorship_ledger.md",
 )
 REQUIRED_COVERS = (
     "covers/01_Cover_Silicon_And_Thermal_Physics.jpg",
@@ -33,6 +35,8 @@ REQUIRED_COVERS = (
     "covers/07_Cover_The_Review_Bus_Chronicles.jpg",
     "covers/08_Cover_Elastic_Memory_Graphs_And_Agentic_Security.jpg",
     "covers/09_Cover_Review_Bus_Chronicles_Season_2.jpg",
+    "covers/10_Cover_Macroeconomic_Liquidity_Physics.jpg",
+    "covers/11_Cover_The_Anti_Survivorship_Ledger.jpg",
 )
 REQUIRED_ASSETS = (
     "assets/11d_concentric_flow.jpg",
@@ -136,7 +140,7 @@ def main() -> int:
             print(f" - {e}")
         return 1
 
-    print("LAB LINT PASSED: 9/9 sanitized volumes, 9/9 covers, 3/3 11D assets, 8/8 sprites, 0 PII/workplace/cognitive/Module-4/archive hits.")
+    print("LAB LINT PASSED: 11/11 sanitized volumes, 11/11 covers, 3/3 11D assets, 8/8 sprites, 0 PII/workplace/cognitive/Module-4/archive hits.")
     return 0
 
 
