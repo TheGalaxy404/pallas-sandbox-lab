@@ -238,7 +238,7 @@ Operating under the most restrictive simulation tier (**Level 5+ Unbounded Matri
 
 ---
 
-### Sandbox 19: The Harmonic Resonant Desync ("The Post-Brownout Hangover") — [INDIRECTLY SOLVED VIA AUDIT-X — QUEUED FOR DIRECT OPERATOR WALKTHROUGH BEFORE SANDBOX 20]
+### Sandbox 19: The Harmonic Resonant Desync ("The Post-Brownout Hangover")
 * **Architectural Context & Emergent Failure State:**
  * *Base Blueprint:* Heterogeneous 2.5D Centaur SoC (AMD Host APU + 7.5 GHz `Zone 0` shoreline / 2.5 GHz interior Taalas Etched Tile over coplanar 16 GHz wave-pipelined bridge, cooled via HMC manifold).
  * *The Trigger (Direct Fallout of Sandbox 18):* Localized VRM droop and decap drain successfully collapsed `Tile A` SRAM / sense-amp margins to clear the Layer 1 paranoia loop. However, stretching the 16 GHz clock while running the HMC manifold at its maximum 1.5 m/s fluid velocity induced an unintended electro-mechanical acoustic coupling.
@@ -296,6 +296,10 @@ Operating under the most restrictive simulation tier (**Level 5+ Unbounded Matri
 * **Core Cybernetic Invariants Formalized:**
  1. *The Proxy-Variable Trap:* Automated systems break when optimization targets a proxy variable (holding any node) rather than the true global invariant (holding the assigned core).
  2. *Weaponizing Adversary Scale:* In asymmetric conflict, an adversary's massive resource advantage (200% production) is transformed into an accelerant against their own network once a topological cascade is initiated.
+
+---
+
+## 5. Distributed-Systems Crisis Translation
 
 ### 5.1 Adversarial AI Software Translation: Incident *"Sovereign Cascade"* (Level 5+ Autonomous Grid Collapse)
 * **Distributed Systems Translation:** Translating the spoke-and-hub exploit into a Level 5+ distributed cybernetic failure specification:

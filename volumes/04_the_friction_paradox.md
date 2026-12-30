@@ -127,7 +127,7 @@ To prevent degenerative cognitive dependency and dopamine loops, the Centaur int
 
 ## 4. The Grand Invariant: The Multi-Layer Thermodynamic Continuity
 
-When all four sandbox lab volumes are viewed together, the complete Centaur framework reveals an unbroken fractal continuity:
+When the sandbox lab volumes are viewed together, the complete Centaur framework reveals an unbroken fractal continuity:
 
 1. **At the Atomic Silicon Layer:** Phonons reflect off diamond lattices unless stepped down by a 3C-SiC acoustic ladder. Energy must be channeled through deliberate geometry.
 2. **At the Hardware Interposer Layer:** The 4x–8x Fractal Shoreline bridges the APU and Taalas copper weights, allowing the Mode B hardware tripwire to veto a hallucination in 0.45 ns.
@@ -142,8 +142,8 @@ The Centaur architecture does not seek to conquer or eliminate friction. **It ma
 ## 5. Macro-Systemic, SKU-Tiering, & Prosumer Product Extensions
 
 ### 5.1 Compartmental AI CapEx Cash-Conservation ODE & `BYO-VRAM` Hybrid Quota Cushion
-* **Pool-Injection Sustainability Metric ($`\rho_i = I_i / (C_{i,0} + \text{OCF}_i)`$):** Separates internal operating-cash-flow funders (`Microsoft 44.6%`, `Meta 65.3%`, `Anthropic ~74.7%`, `Alphabet 78.4%`) from `>100%` external debt/subsidy burners (`Oracle 129.5%`, `OpenAI 144.1%`, `CoreWeave 215.9%`) and hardware bullwhip exposure. A synchronized `40%–45%` CapEx moderation restores Alphabet FCF (`-$36.3B/yr` → `+$44B–$54B/yr`) while reallocating sunk `TPU 8` + `take-or-pay` megawatts across surviving enterprise/open-weight workloads.
-* **`BYO-VRAM` Hybrid Quota Cushion:** When API/subscription subsidy rollbacks  tighten cloud rolling quotas, an opt-in client slider (*"Allocate `X%` local GPU VRAM / RAM / mobile NPU to built-in Gemma L1 intake"*) shifts `70%–90%` of prefill, web scraping, OCR, and PII scrubbing onto consumer-owned silicon—extending effective subscriber quota `3x–5x` and preventing adverse-selection churn, while enterprise deployments pull `Gemma` inside managed on-prem/Vertex boundaries (`Google Distributed Cloud`) to prevent off-meter cloud cannibalization.
+* **Pool-Injection Sustainability Metric ($`\rho_i = I_i / (C_{i,0} + \text{OCF}_i)`$):** Separates internal operating-cash-flow funders (*Hedge Hyperscalers*, $`\rho_i < 0.70`$) and *Speculative Cloud* builders ($`0.70 \le \rho_i \le 1.00`$) from external debt- and subsidy-dependent *Leveraged Neoclouds* ($`\rho_i > 1.00`$) and hardware bullwhip exposure—where a synchronized 40%–45% CapEx moderation restores positive free cash flow while reallocating sunk accelerators and take-or-pay megawatts across surviving enterprise/open-weight workloads (developed with a full stylized compartmental ODE simulator in [Lab Vol. 10](10_macroeconomic_liquidity_physics.md)).
+* **`BYO-VRAM` Hybrid Quota Cushion:** When API/subscription subsidy rollbacks tighten cloud rolling quotas, an opt-in client slider (*"Allocate `X%` local GPU VRAM / RAM / mobile NPU to built-in Gemma L1 intake"*) shifts `70%–90%` of prefill, web scraping, OCR, and PII scrubbing onto consumer-owned silicon—extending effective subscriber quota `3x–5x` and preventing adverse-selection churn, while enterprise deployments pull `Gemma` inside managed on-prem/Vertex boundaries (`Google Distributed Cloud`) to prevent off-meter cloud cannibalization.
 
 ### 5.2 Frontier Model `SKU-Binning` & Compute-Clearance Tiering Isomorphism
 * **Wafer-Binning Mapping (`EPYC / Ryzen 9000` $`\leftrightarrow`$ `Gemini 4` Access Tiers):** Just as server `EPYC` and desktop `Ryzen` share the same `Zen 5` TSMC silicon die separated by fused I/O lanes and `PPT` power caps, frontier model tiers operate on shared foundation weights separated across **four hard infrastructure gates** beyond prompt/skill curve-tuning:

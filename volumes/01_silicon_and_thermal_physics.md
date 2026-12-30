@@ -421,7 +421,7 @@ During second-pass adversarial hardware verification, six coupled hardware, ther
 * **Reorder Buffer (ROB) Speculative Containment:** By locking runtime clocks to the fixed 5.0 GHz : 7.5 GHz harmonic ratio after boot, the 0.45–0.55 ns Zone 0 veto (equivalent to 2.25–2.75 CPU cycles at 5.0 GHz, 0.2 ns/cycle) physically arrives **inside the CPU's uncommitted Reorder Buffer (ROB) window** before a speculative branch instruction can retire or alter L1/L2 cache lines—neutralizing Spectre/Meltdown-style speculative state leakage at the hardware level.
 
 ### 8.3 Challenge 3: The Anti-Goodhart Generational Elective Governance Filter
-* Directly maps the hardware initialization and speculative containment laws of Challenges 1 and 2 onto human institutional selection (detailed in Module 5, Section 3.9 — `Intermediate/05_THE_FRICTION_PARADOX_AND_SYSTEMIC_SYNTHESIS.md`): disarming rehearsed "Boot-Stage" campaign rituals in favor of longitudinal operational friction telemetry, containing policy proposals inside an isolated speculative simulation ROB, and auditing candidates via asymmetric invariant boundary critics rather than gameable scalar KPIs.
+* Directly maps the hardware initialization and speculative containment laws of Challenges 1 and 2 onto human institutional selection (detailed in [Lab Vol. 4, Sec. 3.8](04_the_friction_paradox.md)): disarming rehearsed "Boot-Stage" campaign rituals in favor of longitudinal operational friction telemetry, containing policy proposals inside an isolated speculative simulation ROB, and auditing candidates via asymmetric invariant boundary critics rather than gameable scalar KPIs.
 
 ### 8.4 Challenge 4: eMRAM Write-Endurance, AMD Infinity Fabric (`SDF`/`SCF`) & Co-Planar Substrate Perimeter Micro-Tiles
 * **The Host L3 Cache Routing Trap:** Routing Layer-1 non-volatile weight updates through the host CPU's L3 cache via **AMD Infinity Scalable Data Fabric (`SDF`) / Scalable Control Fabric (`SCF`)** using standard 64-byte MOESI cache lines introduces four severe penalties:
@@ -514,7 +514,7 @@ In this architecture, this subsystem replaces brute-force memory lookup tables a
  * *Resolution:* Just as early graphics programmers exploited exposed IEEE-754 bit representations for the **`0x5f3759df` Fast Inverse Square Root** before dedicated `RSQRTSS` silicon instructions existed, exposing deterministic `VFEXP.COORD` and `VROPE.ROT` hardware instructions enables grassroots "rogue coders" to bypass memory walls in physics-informed AI and real-time procedural engines.
 
 ### 9.5 Three-Tier Hardware Defense Against Weight Abliteration (`Arditi et al., 2024`)
-* **The Abliteration Vulnerability:** Research by Arditi et al. (2024) demonstrated that safety refusal in standard open-weight LLMs is mediated by a single 1D direction $`\hat{\mathbf{r}}`$ in the residual stream. A bad actor with `$`5` of cloud compute can orthogonalize the weight matrices against`$\hat{\mathbf{r}}$ in under an hour:
+* **The Abliteration Vulnerability:** Research by Arditi et al. (2024) demonstrated that safety refusal in standard open-weight LLMs is mediated by a single 1D direction $`\hat{\mathbf{r}}`$ in the residual stream. A bad actor with five dollars of cloud compute can orthogonalize the weight matrices against $`\hat{\mathbf{r}}`$ in under an hour:
 
  ```math
  W'_{\text{out}} = W_{\text{out}} - \hat{\mathbf{r}}\!\left(\hat{\mathbf{r}}^T W_{\text{out}}\right)
@@ -605,7 +605,7 @@ Where `TPU 8t` pairs with Google's `Axion` Arm CPU, **`TPU 8tx`** swaps in **5th
 * **Empirical Validation of Static-vs.-Active Tiering:** `Qwen3.8-Flash-Next` executes a `177B`-parameter (`~85 GB`) model on an `8 GB` consumer GPU by partitioning weights across three physical memory tiers:
  1. **`VRAM` (`6.6 GB`):** Dense shared attention projections and active KV working set.
  2. **System `DDR5` (`125B` Ultra-Sparse MoE, `~6B` Active):** Routed expert FFN slices within dual-channel DDR5 bandwidth limits.
- 3. **`NVMe SSD` (`51.2B` Zero-Math N-Gram Embedding/Lookup Table via `mmap`):** O(1) pointer-indexed static factual lookup bypassing floating-point MAC arrays—independently validating this architecture's `earlier` `"Split-Location PC"` and `earlier` out-of-core bandwidth proofs (out-of-core bandwidth limits).
+ 3. **`NVMe SSD` (`51.2B` Zero-Math N-Gram Embedding/Lookup Table via `mmap`):** O(1) pointer-indexed static factual lookup bypassing floating-point MAC arrays—independently validating Section 9.6's `"Split-Location PC"` tiering and out-of-core bandwidth bounds.
 
 ### 11.3 Hybrid Edge-Cloud Deployment Pattern (3-Stage Privacy-Preserving OCR)
 * **Local-First Edge Offload:** Pairing a quantized local vision-language model on a consumer GPU with an automatic idle VRAM unload timer keeps bulk document ingestion, web page digestion, and PII redaction strictly on localhost (`0%` raw PII transmitted to cloud endpoints).

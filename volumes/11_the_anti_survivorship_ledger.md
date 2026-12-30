@@ -83,7 +83,7 @@ In [Lab Vol. 3](03_11d_cosmology_and_info_physics.md), we had plenty of fun push
 * **Why `4D ECSK` Wins Near-Term Falsifiability Priority:**
   * `ECSK` requires **`0` unconfirmed spatial bulk dimensions** (vs. `7` extra dimensions in `11D` M-theory), making it strictly more parsimonious under Occam's razor and directly testable against `JWST` primordial galaxy-spin asymmetry and CMB parity anomalies.
   * **Open Gaps Kept Visible on Both Sides:** `ECSK` still requires separate `4D` dark-matter fields (whereas Vafa's *Dark Dimension* brane-bulk model naturally generates Kaluza-Klein bulk graviton dark matter), and `ECSK` thermalizes pre-bounce structure into an ultra-hot quark-gluon plasma.
-* **The Hard Schwarzschild Wall:** Neither model allows lab-scale macroscopic horizon engineering—creating even a lunar-scale or planetary-scale gravitational bounce hits a **$`6 \times 10^{43}\,\text{J}`$** mass-energy wall (`~25+` orders of magnitude above terrestrial colliders).
+* **The Hard Schwarzschild Wall:** Neither model allows lab-scale macroscopic horizon engineering—creating even a lunar-scale gravitational bounce demands **$`\sim 6.6 \times 10^{39}\,\text{J}`$** ($`M_{\text{Moon}} c^2`$), scaling through **$`\sim 5.4 \times 10^{41}\,\text{J}`$** at Earth mass up to **$`\sim 6 \times 10^{43}\,\text{J}`$** at gas-giant scale (Saturn mass)—roughly 21 to 25+ orders of magnitude above terrestrial colliders.
 
 ---
 

@@ -116,10 +116,10 @@ Prefer reading offline like a pocket monograph? Every volume is also packaged as
 
 | Volume | Offline Pocket Book (Direct Download) | Highlights |
 | --- | --- | --- |
-| **Vol. 1** | [`Vol_01_Silicon_And_Thermal_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/latest/download/Vol_01_Silicon_And_Thermal_Physics.html) | `205` offline MathML equations, 3-level RAM Gremlin thermal ladder, 3-Hat trio |
+| **Vol. 1** | [`Vol_01_Silicon_And_Thermal_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/latest/download/Vol_01_Silicon_And_Thermal_Physics.html) | `206` offline MathML equations, 3-level RAM Gremlin thermal ladder, 3-Hat trio |
 | **Vol. 2** | [`Vol_02_Tactical_Sandboxes_And_Inversions.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/latest/download/Vol_02_Tactical_Sandboxes_And_Inversions.html) | `46` equations, crisis inversions, `Pointer // Game` sandbox spotlights |
 | **Vol. 3** | [`Vol_03_11D_Cosmology_And_Info_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/latest/download/Vol_03_11D_Cosmology_And_Info_Physics.html) | `160` equations, `3` embedded 11D comic plates, retouched Void headband cover |
-| **Vol. 4** | [`Vol_04_The_Friction_Paradox.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/latest/download/Vol_04_The_Friction_Paradox.html) | `10` equations, Pine vs. Oak context economics, Sutton's Bitter Lesson |
+| **Vol. 4** | [`Vol_04_The_Friction_Paradox.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/latest/download/Vol_04_The_Friction_Paradox.html) | `13` equations, Pine vs. Oak context economics, Sutton's Bitter Lesson |
 | **Vol. 5** | [`Vol_05_Grounded_AI_And_Self_Training.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/latest/download/Vol_05_Grounded_AI_And_Self_Training.html) | Self-training tradeoffs, 6-Gen grounded collectives, `2×2` tone/spine grid |
 | **Vol. 6** | [`Vol_06_Lucky_Guesses_And_Spinoffs.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/latest/download/Vol_06_Lucky_Guesses_And_Spinoffs.html) | `22` real-world convergences vs. studio takes & spin-off hooks |
 | **Vol. 7** | [`Vol_07_The_Review_Bus_Chronicles.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/latest/download/Vol_07_The_Review_Bus_Chronicles.html) | Full `Null`, `MG-C`, `DAG-N`, `DAG-O`, `DAG-C` Review-Bus crew + `98 °C` Gremlin |
@@ -128,7 +128,7 @@ Prefer reading offline like a pocket monograph? Every volume is also packaged as
 | **Vol. 10** | [`Vol_10_Macroeconomic_Liquidity_Physics.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/latest/download/Vol_10_Macroeconomic_Liquidity_Physics.html) | Leaky cash-conservation ODE, Minsky regimes, stylized simulator, `TWh + Exaflops` |
 | **Vol. 11** | [`Vol_11_The_Anti_Survivorship_Ledger.html`](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/latest/download/Vol_11_The_Anti_Survivorship_Ledger.html) | Retired dead ends (`5D → 24D`), `4D ECSK` Occam audit, `2026–2035` observatory gates |
 
-Browse the full release archive at [**`v1.1.1-pocket-editions`**](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/tag/v1.1.1-pocket-editions), or rebuild all `11` books locally from Markdown source:
+Browse the full release archive at [**`v1.1.2-pocket-editions`**](https://github.com/TheGalaxy404/pallas-sandbox-lab/releases/tag/v1.1.2-pocket-editions), or rebuild all `11` books locally from Markdown source:
 
 ```bash
 pip install markdown-it-py
